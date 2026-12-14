@@ -1,6 +1,2063 @@
 /* Auto-generated from validated ÚMV topic modules */
 window.UMV_TOPICS = [
   {
+    "id": "umv-00",
+    "num": 0,
+    "code": "00",
+    "excludeFromExam": true,
+    "title": "Obecné základy a nejčastější zkouškové otázky",
+    "shortTitle": "Obecné základy",
+    "sourceFiles": [
+      "Průřez ÚMV 1–14 + [Obecný základ] (vysokoškolský přehled)"
+    ],
+    "pptSupplement": false,
+    "diagramId": "materials_overview",
+    "estimatedMinutes": 30,
+    "tags": [
+      "kategorie materiálů",
+      "atomové vazby",
+      "skupiny skel",
+      "keramika a dřevo",
+      "polymery a kompozity",
+      "oceli a litiny",
+      "mechanické zkoušky",
+      "nejčastější otázky"
+    ],
+    "summary": {
+      "overview": "Průřezový „must-know“ balíček pro rychlé zopakování nejčastějších a obecných otázek z celého předmětu ÚMV: základní kategorie konstrukčních materiálů, chemické (atomové) vazby a krystalové mřížky, skupiny skel, keramiky a dřeva, dělení polymerů a kompozitů, základní rozdělení ocelí/litin a tepelného zpracování i přehled mechanických zkoušek. Primárně vychází z přednášek ÚMV (včetně odkazů na PDF slidy) a na několika místech je citlivě doplněn o obecné vysokoškolské základy označené štítkem `[Obecný základ]`.",
+      "sections": [
+        {
+          "heading": "Základní kategorie konstrukčních materiálů",
+          "bullets": [
+            "**Hlavní rozdělení dle ÚMV 8**: konstrukční materiály se dělí do tří základních větví — **kovové materiály** (železné a neželezné kovy a jejich slitiny), **nekovové materiály (NKM)** (organické: polymery, dřevo; anorganické: keramika, sklo) a **kompozity** (kombinace dvou a více složek s rozhraním a synergickým efektem).",
+            "**Kovy a slitiny**: dominuje kovová vazba → vysoká elektrická i tepelná vodivost, dobrá pevnost a tvárnost (houževnatost), neprůhlednost a kovový lesk, vyšší hustota (výjimkou jsou lehké kovy jako Al, Mg, Ti).",
+            "**Keramika a sklo (anorganické NKM)**: iontové a kovalentní vazby → velmi vysoká tvrdost, tepelná a chemická odolnost, elektrická a tepelná izolace, ale typická **křehkost** (nízká tažnost a rázová houževnatost). Keramika bývá krystalická/polykrystalická, sklo je **amorfní**.",
+            "**Polymery (organické NKM)**: dlouhé řetězce makromolekul (kovalentní vazby v řetězci, slabé vazby mezi řetězci u termoplastů) → nízká hustota, výborná tvarovatelnost a korozní odolnost, nízký modul pružnosti `E`, omezená teplotní odolnost.",
+            "**Kompozity**: spojují vlastnosti matrice (přenáší zatížení, chrání výztuž) a výztuže (nese hlavní napětí) — dosahují špičkové **specifické pevnosti `R_ms = R_m / ρ`** a tuhosti při nízké hmotnosti."
+          ],
+          "table": {
+            "caption": "Srovnání čtyř hlavních kategorií technických materiálů",
+            "headers": [
+              "Kategorie",
+              "Typická vazba",
+              "Struktura",
+              "Silné stránky",
+              "Typická slabina"
+            ],
+            "rows": [
+              [
+                "Kovy a slitiny",
+                "Kovová",
+                "Krystalická (polykrystal)",
+                "Tvárnost, pevnost, vodivost, houževnatost",
+                "Vyšší hustota, koroze (u Fe slitin)"
+              ],
+              [
+                "Keramika",
+                "Iontová / kovalentní",
+                "Krystalická (často porézní/slinutá)",
+                "Tvrdost, žáruvzdornost, chemická stálost",
+                "Křehkost, nízká pevnost v tahu"
+              ],
+              [
+                "Sklo",
+                "Kovalentní / iontová",
+                "Amorfní (nekrystalická)",
+                "Průhlednost, chemická odolnost, tvrdost",
+                "Křehkost, citlivost na vruby a tepelný šok*"
+              ],
+              [
+                "Polymery",
+                "Kovalentní + sekundární",
+                "Amorfní / semikrystalická / síťovaná",
+                "Nízká hustota, tvarovatelnost, izolace",
+                "Nízká tuhost (E), nižší teplotní odolnost"
+              ],
+              [
+                "Kompozity",
+                "Kombinovaná (rozhraní)",
+                "Vícefázová (matrice + výztuž)",
+                "Vysoká specifická pevnost a tuhost",
+                "Anizotropie, vyšší cena, složitější recyklace"
+              ]
+            ]
+          },
+          "callout": {
+            "type": "tip",
+            "title": "Jak rychle poznat kategorii na zkoušce",
+            "text": "Vždy si spojte trojici: typ vazby → struktura → výsledné vlastnosti. Kovová vazba = vodiče a tvárnost; iontová/kovalentní = tvrdost, izolace a křehkost; makromolekuly = lehkost a snadné tváření."
+          }
+        },
+        {
+          "heading": "Atomové (chemické) vazby, krystalické vs. amorfní látky a mřížky",
+          "bullets": [
+            "**Kovová vazba (nesměrová)**: valenční elektrony se delokalizují do **elektronového plynu** mezi `8–16` kationty → elektrostatická soudržnost, dobrá tvárnost (skluz atomových rovin bez okamžitého roztržení vazby) a vysoká elektrická i tepelná vodivost.",
+            "**Kovalentní vazba (homeopolární)**: směrové sdílení elektronových párů (jednoduchá, dvojná, trojná vazba) → vysoká pevnost a tvrdost, typická pro **polokovy/polovodiče** (`Si, Ge`), diamant a páteř polymerních řetězců.",
+            "**Iontová vazba (heteropolární)**: přenos elektronu při velkém rozdílu elektronegativit (např. `Na⁺` + `Cl⁻`) → elektrostatické poutání opačných iontů → vysoká teplota tání, **elektrické izolanty** v tuhém stavu, křehkost (soli, oxidová keramika).",
+            "**Sekundární (slabé) vazby `[Obecný základ]`**: **van der Waalsovy síly** (dipól–dipól, indukční, disperzní) a **vodíkové můstky** (`H` vázaný na `O, N, F`). Poutají sousední řetězce termoplastů (proto termoplasty při ohřevu měknou a taví se) nebo molekuly vody/organických látek.",
+            "**Krystalické vs. amorfní látky**: krystalické látky mají **dalekodosahové** pravidelné periodické uspořádání atomů (ostrá teplota tání `T_m`; většina kovů a keramiky); amorfní látky mají jen **krátkodosahové** uspořádání (nemají ostrou `T_m`, měknou pozvolna kolem `T_g` — např. sklo, amorfní plasty PS/PMMA/PVC).",
+            "**Tři hlavní mřížky kovů**: **BCC (K8)** = `2` atomy/buňku, `68 %` zaplnění (`Feα, Feδ, Cr, Mo, W`); **FCC (K12)** = `4` atomy/buňku, `74 %` zaplnění, výborná tvárnost (`Feγ, Al, Cu, Ni, Au, Ag, Pb`); **HCP (H12)** = `6` atomů/buňku, `74 %` zaplnění, nižší tvárnost za studena (`Zn, Ti, Mg, Be, Cd`).",
+            "**Poruchy mřížky**: **0D bodové** (vakance, substituční/intersticiální atom, Frenkelova, Schottkyho), **1D čárové** (hranová a šroubová dislokace — umožňují plastickou deformaci!), **2D plošné** (hranice zrn, mozaika), **3D prostorové** (póry, vměstky, trhliny)."
+          ],
+          "table": {
+            "caption": "Přehled primárních a sekundárních atomových vazeb",
+            "headers": [
+              "Vazba",
+              "Typ",
+              "Směrovost",
+              "Mechanismus",
+              "Typické materiály"
+            ],
+            "rows": [
+              [
+                "Kovová",
+                "Primární (silná)",
+                "Nesměrová",
+                "Kationty + delokalizovaný elektronový plyn",
+                "Kovy a slitiny (vodiče)"
+              ],
+              [
+                "Kovalentní (homeopolární)",
+                "Primární (silná)",
+                "Směrová",
+                "Sdílení valenčních elektronových párů",
+                "Polovodiče (Si, Ge), diamant, řetězce polymerů"
+              ],
+              [
+                "Iontová (heteropolární)",
+                "Primární (silná)",
+                "Nesměrová (elektrost.)",
+                "Přenos e⁻ → kationt + aniont",
+                "Soli (NaCl), oxidová keramika (izolanty)"
+              ],
+              [
+                "Van der Waalsova + vodíkové můstky [Obecný základ]",
+                "Sekundární (slabá)",
+                "Slabá / směrová (H-můstek)",
+                "Přitahování elektrických dipólů",
+                "Vazby mezi řetězci termoplastů, voda, grafit mezi vrstvami"
+              ]
+            ]
+          },
+          "callout": {
+            "type": "exam",
+            "title": "Nejčastější zkouškový dotaz k vazbám",
+            "text": "Proč jsou kovy tvárné a keramika křehká? Kovová vazba je nesměrová — při posunu atomové roviny (skluzu dislokace) elektronový plyn plynule drží kationty dál pohromadě. U iontové vazby posun o jednu pozici postaví vedle sebe stejně nabité ionty (+ vedle +), které se odpudí → křehký lom."
+          }
+        },
+        {
+          "heading": "Skupiny skel, keramika a dřevo (NKM)",
+          "bullets": [
+            "**Čtyři hlavní skupiny skel dle ÚMV 8**: (1) **křemičitá skla** — čistý `SiO₂` (`T_t = 1610 °C`), špičková propustnost pro **UV záření** (optická vlákna, baňky halogenových lamp, polovodiče); (2) **olovnatokřemičitá (křišťál)** — `18–35 % PbO` místo Ca složek, **vysoký index lomu** a **pohlcování RTG záření**; (3) **borokřemičitá (varná skla)** — tvrdá, **odolná přímému zahřívání** a vysoce chemicky odolná (laboratorní baňky, kádinky, pečicí nádoby, farmacie); (4) **speciální skla** (optika, elektrosklo, skleněná vlákna).",
+            "**Další rozšířené skupiny skel `[Obecný základ]`**: **sodnovápenatokřemičitá (běžná) skla** (`SiO₂ + Na₂O + CaO`, cca 90 % světové výroby — okna, láhve, obalové sklo; `Na₂O` snižuje tavicí teplotu, `CaO` zvyšuje chemickou odolnost) a **hlinitokřemičitá skla** (`Al₂O₃ + SiO₂` — vysoká tepelná a mechanická odolnost, např. chemicky tvrzená krycí skla displejů).",
+            "**Bezpečnostní vrstvené sklo (ÚMV 11)**: dvě či více tabulí skla spojených polymerní fólií **PVB**, která při rozbití udrží střepy pohromadě (autoskla, zábradlí).",
+            "**Tři kategorie keramiky (ÚMV 8)**: **hrubá keramika** (hrnčířské zboží, kamenina), **jemná keramika** (kameninové zboží, sanitární porcelán, porcelán) a **technická keramika** (řezné materiály/destičky, součásti spalovacích motorů, topné elementy, součásti čerpadel).",
+            "**Dřevo podle tvrdosti (ÚMV 8)**: **měkká** (smrk, vrba, topol, lípa), **středně tvrdá** (buk, dub, hrušeň — častý chyták!), **tvrdá** (habr, javor, eben). Velkoplošné desky: **OSB** (velké orientované třísky), **dřevotříska** (jemné třísky), **sololit** (dřevěná vlákna) + **lepené nosníky**."
+          ],
+          "table": {
+            "caption": "Přehled nejpopulárnějších skupin skel (ÚMV 8 + Obecný základ)",
+            "headers": [
+              "Skupina skla",
+              "Charakteristické složení",
+              "Klíčové vlastnosti",
+              "Typické použití"
+            ],
+            "rows": [
+              [
+                "Křemičité (křemenné)",
+                "Čistý SiO₂ (T_t = 1610 °C)",
+                "Výborná propustnost UV, extrémní tepelná odolnost",
+                "Optická vlákna, halogenové žárovky, polovodiče"
+              ],
+              [
+                "Olovnatokřemičité (křišťál)",
+                "SiO₂ + 18–35 % PbO",
+                "Vysoký index lomu (lesk), pohlcuje RTG záření",
+                "Dekorativní křišťál, radiační ochranná skla"
+              ],
+              [
+                "Borokřemičité (varné)",
+                "SiO₂ + B₂O₃",
+                "Odolnost přímému ohřevu (malá roztažnost), chemická stálost",
+                "Laboratorní sklo, varné a pečicí nádoby, farmacie"
+              ],
+              [
+                "Sodnovápenaté [Obecný základ]",
+                "SiO₂ + Na₂O + CaO",
+                "Levné, snadno tvarovatelné, nižší tepelná odolnost",
+                "Běžná okna, láhve, sklenice (~90 % produkce)"
+              ],
+              [
+                "Speciální skla",
+                "Dle funkce (vč. hlinitokřemičitých)",
+                "Optická čistota, pevnost, elektroizolace",
+                "Optika, elektrosklo, skleněná vlákna, displeje"
+              ]
+            ]
+          },
+          "callout": {
+            "type": "warning",
+            "title": "Dva klasické chytáky z ÚMV 8",
+            "text": "1) Dub a buk patří v ÚMV 8 do STŘEDNĚ TVRDÝCH dřev (tvrdá jsou habr, javor, eben). 2) UV záření propouští čisté křemičité sklo, zatímco RTG záření pohlcuje olovnaté (křišťálové) sklo s 18–35 % PbO."
+          }
+        },
+        {
+          "heading": "Polymery a kompozitní materiály",
+          "bullets": [
+            "**Dělení polymerů podle původu**: **přírodní** (rostlinná vlákna: len, bavlna, konopí, juta; živočišná: vlna, chlupy; celulóza, přírodní kaučuk/latex, dřevo, pryskyřice) a **syntetické** (vznikají **polymerací, polyadicí nebo polykondenzací**).",
+            "**Tři základní skupiny syntetických polymerů**: **termoplasty** (lineární/rozvětvené nezesíťované řetězce → **tavitelné**, opakovaně tvářitelné, rozpustné; např. PE, PP, PS, PVC, PA, PC, PEEK), **reaktoplasty / termosety** (hustě prostorově zesíťované → **netavitelné**, nerozpustné, nebobtnají, tvrdé a křehké; např. epoxidy, polyestery, fenoplasty, PU) a **elastomery** (řídce zesíťované → **netavitelné**, v rozpouštědlech bobtnají, vysoce elastické; pryže a kaučuky).",
+            "**Amorfní vs. semikrystalické termoplasty**: **amorfní** (PS, PMMA, PVC) jsou transparentní, mají jen `T_g`, širokou zpracovatelskou oblast a **nelze je zvlákňovat**; **semikrystalické** (PE, PP, PA, POM) jsou neprůhledné/mléčné, mají `T_g` i ostrou `T_m`, úzkou zpracovatelskou oblast a jsou vláknotvorné.",
+            "**Pyramida termoplastů**: standardní do `90 °C` (~115 mil. t/rok: PE, PP, PS, PVC, PET) → konstrukční do `140 °C` (~9 mil. t: PA, POM, PC, PMMA, ABS, PBT) → vysokoteplotní/speciální nad `140 °C` (<1 mil. t: PEEK, PPS, LCP, PI, PAI, PSU, PES, PEI).",
+            "**Kompozity — 6 kombinací složek (ÚMV 11)**: kov/kov (tvrdý chrom, plátování), kov/anorg. nekov (smaltování), kov/polymer (pokovené plasty), polymer/polymer (lyže, fólie), polymer/anorg. nekov (skelná/uhlíková vlákna v plastu, PVB sklo) a anorg. nekov/anorg. nekov (sklo–keramika).",
+            "**Sendvičové konstrukce**: tenké pevné **potahy** přenášejí **normálové napětí** (tah/tlak), lehké **jádro** (pěna, voština) přenáší **smykové napětí**. Při tloušťce `4t` roste tuhost `37×` a pevnost `9,25×` za pouhých `+6 %` hmotnosti (`1,06×`).",
+            "**Slinuté karbidy (třída 18)**: kompozity práškové metalurgie (`≥ 94 %` karbidů `WC, TiC, TaC` + pojivo `Co`); vyšší podíl `Co` = vyšší houževnatost, nižší tvrdost."
+          ],
+          "table": {
+            "caption": "Rychlé rozlišení termoplastů, termosetů a elastomerů",
+            "headers": [
+              "Skupina",
+              "Síťování",
+              "Tavitelnost",
+              "Rozpouštědla",
+              "Příklady"
+            ],
+            "rows": [
+              [
+                "Termoplasty",
+                "Nezesíťované (lineární/rozvětvené)",
+                "Tavitelný (recyklovatelný přetavením)",
+                "Rozpustné",
+                "PE, PP, PS, PVC, PA, PC, PEEK"
+              ],
+              [
+                "Termosety (reaktoplasty)",
+                "Hustě (silně) zesíťované",
+                "Netavitelný (při přehřátí degraduje)",
+                "Nerozpustné, nebobtnají",
+                "Epoxidy, polyestery, fenoplasty, PU"
+              ],
+              [
+                "Elastomery",
+                "Řídce zesíťované (vulkanizace)",
+                "Netavitelný",
+                "Nerozpustné, bobtnají",
+                "Přírodní a syntetické kaučuky / pryže"
+              ]
+            ]
+          },
+          "callout": null
+        },
+        {
+          "heading": "Železné a neželezné kovy, oceli, litiny a tepelné zpracování",
+          "bullets": [
+            "**Hranice ocel vs. litina**: **ocel** má do **2,1 % C** (`2,11–2,14 % C`, uhlík vázán jako cementit `Fe₃C`), **litina** má nad **2,1 % C** (uhlík jako grafit u šedých/tvárných litin nebo jako `Fe₃C` u bílých litin).",
+            "**Klíčové fáze a směsi v diagramu Fe–Fe₃C**: **ferit (F)** = intersticiální tuhý roztok C v `Feα` (max. `0,018 % C`, měkký, magnetický do `769 °C`); **austenit (A)** = tuhý roztok C v `Feγ` (max. `2,11 % C`, nemagnetický); **cementit (`Fe₃C`)** = tvrdý křehký karbid (`6,68 % C`); **perlit (P)** = eutektoidní směs `F + Fe₃C` (`0,765 % C`, `727 °C`); **ledeburit (L)** = eutektická směs (`4,3 % C`, `1147 °C`).",
+            "**Třídy ocelí dle ČSN**: `10–11` nelegované konstrukční obvyklých jakostí, `12` ušlechtilé uhlíkové, `13–16` konstrukční nízkolegované/střednělegované, `17` vysoce legované korozivzdorné/žáruvzdorné, `18` slinuté karbidy (nejsou klasické oceli!), `19` nástrojové oceli.",
+            "**Druhy litin (EN 1560)**: podle tvaru grafitu — `EN-GJL` šedá (lupínkový grafit — tlumí vibrace, křehká v tahu), `EN-GJS` tvárná (kuličkový grafit — vysoká pevnost i houževnatost), `EN-GJM` temperovaná (vločkový), `EN-GJV` s červíkovitým grafitem, `EN-GJN` bílá (bez grafitu, cementitická).",
+            "**Tepelné zpracování (TZ)**: **žíhání** (pomalé chlazení — změkčení, odstranění pnutí, normalizace zrna), **kalení** (rychlé ochlazení z austenitu nad kritickou rychlost → vznik tvrdého přesyceného **martenzitu**), **popouštění** (ohřev pod `A_1` po kalení → snížení pnutí a křehkosti; kalení + vysoké popouštění = **zušlechťování**), **ChTZ** (difuzní sycení povrchu: cementování `C`, nitridování `N` → tvrdý povrch + houževnaté jádro).",
+            "**Neželezné kovy (ÚMV 7)**: lehké (`Al`, `Mg`, `Ti` — nízká hustota, letecký/automobilový průmysl; slitiny Al často vytvrzovatelné/precipitačně zpevňované), těžké (`Cu` + slitiny: **mosaz `Cu–Zn`**, **bronz `Cu–Sn`** aj., `Ni`, `Zn`, `Pb`, `Sn`) a drahé/žáruvzdorné (`Au, Ag, Pt, W, Mo`)."
+          ],
+          "table": {
+            "caption": "Rychlá mapa železných slitin a základního tepelného zpracování",
+            "headers": [
+              "Pojem / proces",
+              "Klíčová hodnota / složení",
+              "Výsledná struktura a účel"
+            ],
+            "rows": [
+              [
+                "Ocel vs. litina",
+                "Hranice 2,11 % C (bod E)",
+                "Do 2,1 % C tvárné oceli; nad 2,1 % C slévárenské litiny"
+              ],
+              [
+                "Žíhání (normalizační / na měkko)",
+                "Pomalé chlazení (pec / vzduch)",
+                "Zjemnění zrna, odstranění pnutí, snadná obrobitelnost"
+              ],
+              [
+                "Kalení",
+                "Rychlé chlazení z austenitu",
+                "Vznik martenzitu — maximální tvrdost, ale křehkost a pnutí"
+              ],
+              [
+                "Popouštění / Zušlechťování",
+                "Ohřev pod A₁ po kalení",
+                "Snížení křehkosti; zušlechťování = optimální pevnost + houževnatost"
+              ],
+              [
+                "ChTZ (cementování / nitridování)",
+                "Difuzní sycení povrchu C / N",
+                "Tvrdá otěruvzdorná povrchová vrstva + houževnaté jádro"
+              ]
+            ]
+          },
+          "callout": null
+        },
+        {
+          "heading": "Přehled mechanických vlastností a zkoušek materiálů",
+          "bullets": [
+            "**Statická tahová zkouška (ÚMV 12)**: základní zdroj konstrukčních charakteristik — z tahového diagramu `σ–ε` odečítáme **modul pružnosti `E`** (tuhost — směrnice Hookeovy přímky `σ = E·ε`), **mez kluzu `R_e`** (příp. smluvní **`R_p0,2`** při `0,2 %` trvalé deformace), **mez pevnosti `R_m = F_m / S_0`**, **tažnost `A`** a **kontrakci `Z`** (míry tvárnosti).",
+            "**Dynamické zkoušky (ÚMV 13)**: **Charpyho rázová zkouška** (těleso `10×10×55 mm`, V-vrub `2 mm`) měří nárazovou práci `K` a vrubovou houževnatost `KCV`. S poklesem teploty u BCC ocelí nastává přechod z tvárného na křehký lom (**tranzitní teplota `t_T`**). **Únavová zkouška** (Wöhlerova křivka `σ_a–log N`) zjišťuje mez únavy (oceli ji mají kolem `10⁷` cyklů, polymery a Al slitiny nikoli).",
+            "**Zkoušky tvrdosti (ÚMV 14)**: tvrdost je odpor povrchu proti vnikání cizího tělesa (nesouvisí přímo s tuhostí ani křehkostí). Hlavní metody: **Mohs** (vrypová `1–10` pro minerály), **Brinell `HBW`** (kulička — měkké oceli, litiny, neželezné kovy), **Vickers `HV`** (diamantový jehlan `136°` — univerzální, nezávislá na zatížení), **Rockwell `HRA/HRB/HRC`** (rychlé měření hloubky vtisku bez optiky — `HRC` pro kalené oceli), **Shore `A/D`** (durometr pro pryže a plasty), **instrumentovaná nanoindentace** (Berkovichův indentor, měří současně `H_IT` i `E_IT`)."
+          ],
+          "table": {
+            "caption": "Kterou zkoušku zvolit pro jakou vlastnost?",
+            "headers": [
+              "Zkouška",
+              "Co zjišťuje",
+              "Hlavní veličiny / jednotky",
+              "Typické použití"
+            ],
+            "rows": [
+              [
+                "Statická tahová zkouška",
+                "Pevnost, tuhost, tvárnost",
+                "E, R_e / R_p0,2, R_m [MPa]; A, Z [%]",
+                "Základní dimenzování konstrukcí"
+              ],
+              [
+                "Charpyho rázová zkouška",
+                "Houževnatost, citlivost na vrub a mráz",
+                "KV [J], KCV [J/cm²], t_T [°C]",
+                "Kontrola proti křehkému lomu ocelí"
+              ],
+              [
+                "Únavová zkouška (Wöhler)",
+                "Životnost při cyklickém zatížení",
+                "σ_c (mez únavy), počet cyklů N",
+                "Hřídele, pružiny, letecké díly"
+              ],
+              [
+                "Brinell / Vickers / Rockwell",
+                "Tvrdost kovů",
+                "HBW, HV, HRC / HRB",
+                "Kontrola tepelného zpracování a jakosti"
+              ],
+              [
+                "Shore A / D",
+                "Tvrdost polymerů a pryží",
+                "Shore A (měkké), Shore D (tvrdší)",
+                "Těsnění, pneumatiky, plastové díly"
+              ]
+            ]
+          },
+          "callout": {
+            "type": "tip",
+            "title": "Nezaměňujte 4 základní mechanické pojmy!",
+            "text": "Tuhost (modul E) = jak málo se díl prohne. Pevnost (R_m, R_e) = jak velkou sílu unese bez porušení/tečení. Tvrdost (HV, HRC) = odpor povrchu proti vtlačení/poškrábání. Houževnatost (KCV) = schopnost pohltit energii před lomem (opak křehkosti)."
+          }
+        }
+      ],
+      "pptSection": null
+    },
+    "cheatSheet": {
+      "oneMinute": [
+        "4+1 hlavní kategorie materiálů: kovy (kovová vazba, tvárné vodiče), keramika (iontová/kovalentní, tvrdá a křehká), sklo (amorfní, průhledné a křehké), polymery (makromolekuly, lehké a tvarovatelné) a kompozity (matrice + výztuž, vysoká specifická pevnost).",
+        "Atomové vazby: primární silné = kovová (nesměrová, elektronový plyn), kovalentní (sdílené páry, směrová), iontová (přenos e⁻, kationt + aniont); sekundární slabé [Obecný základ] = van der Waalsovy a vodíkové můstky (drží pohromadě řetězce termoplastů).",
+        "Mřížky kovů: BCC/K8 (2 atomy, 68 %: Feα, Cr, Mo, W), FCC/K12 (4 atomy, 74 %, nejtvárnější: Feγ, Al, Cu, Ni, Au, Ag), HCP/H12 (6 atomů, 74 %: Ti, Mg, Zn).",
+        "Skupiny skel (ÚMV 8): křemičité (SiO₂, 1610 °C, propouští UV), olovnatokřemičité/křišťál (18–35 % PbO, vysoký lom, pohlcuje RTG), borokřemičité (varné, přímý oheň + chemická odolnost), speciální (+ běžné sodnovápenaté [Obecný základ]).",
+        "Keramika = hrubá / jemná / technická; Dřevo = měkké (smrk, lípa), středně tvrdé (dub, buk, hrušeň!), tvrdé (habr, javor, eben).",
+        "Polymery = termoplasty (nezesíťované, tavitelné), termosety/reaktoplasty (hustě zesíťované, netavitelné, nebobtnají) a elastomery (řídce zesíťované, netavitelné, bobtnají). Amorfní polymery nelze zvlákňovat!",
+        "Fe–C: hranice ocel / litina je 2,11 % C; perlit = 0,765 % C (727 °C); ledeburit = 4,3 % C (1147 °C). Kalení → martenzit; zušlechťování = kalení + vysoké popouštění.",
+        "Zkoušky: tah = E, R_e/R_p0,2, R_m, A; Charpy = KCV a tranzitní teplota t_T; tvrdost = HBW (kulička), HV (jehlan 136°), HRC (kužel, hloubka), Shore A/D (plasty/pryže)."
+      ],
+      "keyNumbers": [
+        {
+          "label": "Hranice ocel / litina",
+          "value": "2,11 % C (2,1 %)",
+          "note": "Max. rozpustnost C v austenitu (bod E)"
+        },
+        {
+          "label": "Teplota tání čistého SiO₂",
+          "value": "1610 °C",
+          "note": "Základ křemičitých (UV) skel"
+        },
+        {
+          "label": "Obsah PbO v křišťálu",
+          "value": "18–35 % PbO",
+          "note": "Vysoký index lomu + pohlcování RTG"
+        },
+        {
+          "label": "Zaplnění mřížek BCC / FCC / HCP",
+          "value": "68 % / 74 % / 74 %",
+          "note": "Počty atomů v buňce: 2 / 4 / 6"
+        },
+        {
+          "label": "Sendvič tloušťky 4t vs. laminát t",
+          "value": "37× tuhost, 9,25× pevnost",
+          "note": "Při nárůstu hmotnosti jen o +6 % (1,06×)"
+        },
+        {
+          "label": "Smluvní mez kluzu R_p0,2",
+          "value": "0,2 % trvalé deformace",
+          "note": "U materiálů bez výrazné meze kluzu"
+        },
+        {
+          "label": "Vrcholový úhel Vickerse (HV)",
+          "value": "136°",
+          "note": "Diamantový čtyřboký jehlan; univerzální metoda"
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Hookeův zákon (lineární pružnost)",
+          "formula": "σ = E · ε",
+          "units": "MPa",
+          "note": "E = modul pružnosti v tahu (míra tuhosti)"
+        },
+        {
+          "name": "Mez pevnosti v tahu",
+          "formula": "R_m = F_m / S_0",
+          "units": "MPa (N/mm²)",
+          "note": "Maximální síla vztažená k počátečnímu průřezu"
+        },
+        {
+          "name": "Specifická pevnost",
+          "formula": "R_ms = R_m / ρ",
+          "units": "kNm/kg (m)",
+          "note": "Klíčová výhoda kompozitů a lehkých slitin"
+        },
+        {
+          "name": "Nárazová práce (Charpy)",
+          "formula": "K = m · g · (h₁ − h₂)",
+          "units": "J",
+          "note": "Rozdíl potenciální energie kladiva před a po nárazu"
+        }
+      ],
+      "mnemonics": [
+        "Skla: Křemenné = UV + 1610 °C; Olovnaté (PbO) = Lesk + RTG štít; Borokřemičité = VARNÉ (oheň + chemie); Sodnovápenaté = běžná okna a láhve.",
+        "Dřevo (ÚMV 8 chyták): Smrk je MĚKKÝ, Dub s Bukem jsou STŘEDNÍ, až Habr, Javor a Eben jsou TVRDÉ!",
+        "Polymery podle sítě: Termoplast = špagety (jdou přetavit), Elastomer = řídká síťka (pruží a bobtná), Termoset = hustá klec (tvrdý, netavitelný, nebobtná).",
+        "Tuhost ≠ Pevnost ≠ Tvrdost ≠ Houževnatost: Sklo je tvrdé a tuhé, ale křehké (málo houževnaté); guma je pružná, ale má nízkou tuhost E."
+      ],
+      "quickCompare": {
+        "caption": "Rychlé srovnání čtyř hlavních skupin materiálů",
+        "headers": [
+          "Vlastnost",
+          "Kovy",
+          "Keramika & Sklo",
+          "Polymery",
+          "Kompozity"
+        ],
+        "rows": [
+          [
+            "Hustota",
+            "Střední až vysoká",
+            "Střední",
+            "Velmi nízká",
+            "Nízká až střední"
+          ],
+          [
+            "Tuhost (modul E)",
+            "Vysoká",
+            "Velmi vysoká",
+            "Nízká",
+            "Vysoká (ve směru vláken)"
+          ],
+          [
+            "Tvárnost / houževnatost",
+            "Vysoká",
+            "Velmi nízká (křehké)",
+            "Nízká až vysoká",
+            "Řízená skladbou"
+          ],
+          [
+            "Elektrická vodivost",
+            "Vodiče",
+            "Izolanty",
+            "Izolanty (kromě ICP)",
+            "Dle složek"
+          ],
+          [
+            "Teplotní odolnost",
+            "Střední až vysoká",
+            "Nejvyšší",
+            "Nízká (většina <140 °C)",
+            "Dle matrice"
+          ]
+        ]
+      }
+    },
+    "openQuestions": [
+      {
+        "id": "umv-00-oq-1",
+        "difficulty": "zaklad",
+        "question": "Jaké jsou hlavní kategorie konstrukčních materiálů a jak se liší jejich základní vlastnosti?",
+        "hint": "Rozdělte je podle ÚMV 8 na kovy, nekovy (organické a anorganické) a kompozity a porovnejte vodivost, hustotu, tuhost a tvárnost.",
+        "answer": "Konstrukční materiály dělíme do tří hlavních větví: 1) Kovové materiály (železné a neželezné kovy a slitiny) — dobrá pevnost, tvárnost, elektrická i tepelná vodivost, vyšší hustota. 2) Nekovové materiály (NKM) — organické (polymery, dřevo: nízká hustota, snadná tvarovatelnost, elektroizolace, nižší teplotní odolnost) a anorganické (keramika, sklo: vysoká tvrdost, tepelná a chemická stálost, elektroizolace, ale výrazná křehkost). 3) Kompozity — kombinace dvou a více složek (matrice + výztuž) dosahující vysoké specifické pevnosti a tuhosti při nízké hmotnosti.",
+        "keyTerms": [
+          "kovové materiály",
+          "NKM",
+          "keramika a sklo",
+          "polymery",
+          "kompozity"
+        ],
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 3,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-2",
+        "difficulty": "zaklad",
+        "question": "Jaký je rozdíl mezi kovovými a nekovovými konstrukčními materiály (NKM) z hlediska vazeb a struktury?",
+        "hint": "Srovnejte typ chemické vazby (kovová vs. iontová/kovalentní/makromolekulární) a její dopad na vodivost a tvárnost.",
+        "answer": "Kovy mají nesměrovou kovovou vazbu s delokalizovaným elektronovým plynem v krystalické mřížce, což zajišťuje vysokou elektrickou i tepelnou vodivost a plastickou tvárnost. Nekovové konstrukční materiály (NKM) mají směrové kovalentní či iontové vazby (keramika, sklo) nebo dlouhé kovalentní makromolekulární řetězce poutané slabšími mezimolekulárními silami či příčnými můstky (polymery), proto jsou zpravidla elektrickými a tepelnými izolanty.",
+        "keyTerms": [
+          "kovová vazba",
+          "NKM",
+          "elektronový plyn",
+          "izolanty",
+          "tvárnost"
+        ],
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 19,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-3",
+        "difficulty": "zaklad",
+        "question": "Co jsou to krystalické a amorfní látky a jak se liší jejich chování při zahřívání?",
+        "hint": "Zaměřte se na dosah uspořádání atomů (dalekodosahové vs. krátkodosahové) a teploty T_m vs. T_g.",
+        "answer": "Krystalické látky (většina kovů, keramika) mají stavební částice pravidelně periodicky uspořádané v celém 3D prostoru (dalekodosahové uspořádání) a při zahřívání tají při přesné (ostré) teplotě tání T_m. Amorfní látky (sklo, amorfní polymery jako PS, PMMA, PVC) mají pouze krátkodosahové uspořádání bez periodické mřížky; nemají ostrou teplotu tání T_m, ale měknou pozvolna přes teplotu skelného přechodu T_g.",
+        "keyTerms": [
+          "krystalická látka",
+          "amorfní látka",
+          "teplota tání T_m",
+          "teplota skelného přechodu T_g"
+        ],
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 27,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-4",
+        "difficulty": "zkouska",
+        "question": "Co znamená specifická pevnost (R_ms) a proč jsou z tohoto pohledu kompozity a lehké kovy výhodnější než běžná ocel?",
+        "hint": "Uveďte vzorec R_ms = R_m / ρ a porovnejte hustotu oceli oproti Al, Ti a uhlíkovým/skelným kompozitům.",
+        "answer": "Specifická pevnost je poměr meze pevnosti k hustotě materiálu (R_ms = R_m / ρ). Vyjadřuje, jak velké zatížení materiál unese na jednotku své hmotnosti. Ocel má vysokou hustotu (~7,85 g/cm³), zatímco lehké slitiny (Al, Ti) a zvláště vláknové kompozity (uhlíková či skelná vlákna v polymerní matrici) dosahují vysoké pevnosti při mnohonásobně nižší hustotě, což je zásadní v letectví, kosmonautice a dopravě.",
+        "keyTerms": [
+          "specifická pevnost R_ms",
+          "hustota",
+          "kompozity",
+          "lehké slitiny"
+        ],
+        "ref": {
+          "file": "ÚMV_11_Kompozitní materiály-1.pdf",
+          "page": 200,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-5",
+        "difficulty": "zaklad",
+        "question": "Vyjmenujte a srovnejte tři hlavní primární (silné) chemické vazby mezi atomy.",
+        "hint": "Popište kovovou, kovalentní (homeopolární) a iontovou (heteropolární) vazbu — mechanismus, směrovost a příklady látek.",
+        "answer": "1) Kovová vazba (nesměrová): valenční elektrony se delokalizují do elektronového plynu poutajícího 8–16 sousedních kationtů → kovy (vodiče, tvárné). 2) Kovalentní vazba (homeopolární, směrová): překryv orbitalů a sdílení elektronových párů → polokovy/polovodiče (Si, Ge), diamant, páteře polymerů. 3) Iontová vazba (heteropolární): přenos elektronu při velkém rozdílu elektronegativit za vzniku kationtu a aniontu (např. Na⁺Cl⁻) → soli, oxidová keramika (vysoká T_t, izolanty, křehkost).",
+        "keyTerms": [
+          "kovová vazba",
+          "kovalentní vazba",
+          "iontová vazba",
+          "elektronový plyn"
+        ],
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 19,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-6",
+        "difficulty": "zaklad",
+        "question": "[Obecný základ] Jakou roli hrají sekundární (slabé) vazby — van der Waalsovy síly a vodíkové můstky — v technických materiálech?",
+        "hint": "Zamyslete se nad tím, co drží pohromadě jednotlivé makromolekulární řetězce v termoplastech a proč mají nižší teplotu tání než kovy.",
+        "answer": "[Obecný základ] Sekundární vazby (van der Waalsovy dipólové interakce a vodíkové můstky) jsou řádově slabší než vazby primární, protože nedochází k přenosu ani sdílení elektronů. V technické praxi drží pohromadě sousední řetězce v termoplastech (např. v PE, PP, PA) nebo vrstvy v grafitu. Protože se snadno narušují tepelným pohybem, mají termoplasty nízký modul pružnosti a nízké teploty měknutí/tání a lze je opakovaně přetavovat.",
+        "keyTerms": [
+          "Obecný základ",
+          "van der Waalsovy vazby",
+          "vodíkový můstek",
+          "termoplasty"
+        ],
+        "ref": null
+      },
+      {
+        "id": "umv-00-oq-7",
+        "difficulty": "zkouska",
+        "question": "Vysvětlete souvislost mezi typem atomové vazby a křehkostí keramiky oproti tvárnosti kovů.",
+        "hint": "Co se stane při smykovém posunu jedné atomové roviny v kovové mřížce oproti iontovému či kovalentnímu krystalu?",
+        "answer": "V kovech je vazba nesměrová (elektronový plyn), takže při skluzu dislokace se atomy snadno posunou do nové rovnovážné polohy a materiál se plasticky deformuje bez porušení soudržnosti. V iontové keramice vede posun roviny ke sblížení stejně nabitých iontů (+ proti +), které se silně odpudí a způsobí okamžitý štěpný (křehký) lom. U kovalentní vazby vysoká směrovost brání snadnému skluzu a vazby se raději přetrhnou.",
+        "keyTerms": [
+          "nesměrová vazba",
+          "skluz dislokací",
+          "křehký lom",
+          "iontová keramika"
+        ],
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 19,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-8",
+        "difficulty": "zaklad",
+        "question": "Srovnejte tři hlavní krystalové mřížky technických kovů (BCC, FCC, HCP) — počet atomů, zaplnění, tvárnost a příklady kovů.",
+        "hint": "Vzpomeňte si na K8, K12 a H12 a na typické zástupce (Feα, Feγ, Al, Cu, Ti, Mg).",
+        "answer": "BCC (K8, kubická prostorově středěná): 2 atomy/buňku, koordinační číslo 8, zaplnění 68 %, střední tvárnost a sklon ke křehnutí za mrazu (Feα, Feδ, Cr, Mo, W). FCC (K12, kubická plošně středěná): 4 atomy/buňku, K = 12, zaplnění 74 %, výborná tvárnost díky mnoha skluzovým systémům (Feγ, Al, Cu, Ni, Au, Ag, Pb). HCP (H12, šesterečná těsně uspořádaná): 6 atomů/buňku, K = 12, zaplnění 74 %, omezená tvárnost za studena (Zn, Ti, Mg, Be, Cd).",
+        "keyTerms": [
+          "BCC (K8)",
+          "FCC (K12)",
+          "HCP (H12)",
+          "prostorové zaplnění",
+          "tvárnost"
+        ],
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 39,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-9",
+        "difficulty": "zaklad",
+        "question": "Jak rozdělujeme poruchy krystalové mřížky podle jejich geometrické dimenze (0D až 3D) a která z nich umožňuje plastickou deformaci kovů?",
+        "hint": "Uveďte příklady bodových, čárových, plošných a prostorových poruch.",
+        "answer": "Poruchy dělíme na: 0D bodové (vakance, substituční a intersticiální atom, Frenkelova a Schottkyho porucha — řídí difuzi a zpevnění tuhého roztoku), 1D čárové/lineární (hranová a šroubová dislokace, disklinace — pohyb dislokací umožňuje plastickou deformaci kovů), 2D plošné (hranice zrn, mozaiková struktura — brzdí pohyb dislokací, zjemnění zrna zvyšuje pevnost) a 3D prostorové (póry, dutiny, vměstky, trhliny — koncentrátory napětí).",
+        "keyTerms": [
+          "bodové poruchy 0D",
+          "dislokace 1D",
+          "hranice zrn 2D",
+          "prostorové poruchy 3D"
+        ],
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 45,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-10",
+        "difficulty": "zaklad",
+        "question": "Jaké čtyři hlavní skupiny skel rozlišuje přednáška ÚMV 8 a jaké jsou jejich klíčové vlastnosti a použití?",
+        "hint": "Křemičitá (SiO₂), olovnatokřemičitá (PbO), borokřemičitá (varná) a speciální skla.",
+        "answer": "1) Křemičitá skla — čistý křemen SiO₂ (T_t = 1610 °C), výborná propustnost pro UV záření; použití: ploché/užitkové sklo, optická vlákna, baňky halogenových lamp, polovodiče. 2) Olovnatokřemičitá (křišťál) — 18–35 % PbO místo vápenatých složek, vysoký index lomu světla a schopnost pohlcovat RTG/tvrdé EM záření; použití: dekorativní křišťál, ochranná radiační skla. 3) Borokřemičitá (varná skla) — tvrdá, chemicky odolná (koroziodolná) a odolná vysokým teplotám při přímém zahřívání; použití: laboratorní sklo, farmacie, pečicí nádoby. 4) Speciální skla — optika, elektrosklo, skleněná vlákna.",
+        "keyTerms": [
+          "křemičité sklo",
+          "olovnatokřemičité sklo",
+          "borokřemičité sklo",
+          "speciální skla"
+        ],
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 26,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-11",
+        "difficulty": "zaklad",
+        "question": "[Obecný základ] Co jsou sodnovápenatá (běžná) a hlinitokřemičitá skla a proč se do SiO₂ přidávají taviva jako Na₂O a CaO?",
+        "hint": "Čistý křemen taje až při 1610 °C — jak složky Na₂O a CaO usnadňují výrobu běžných oken a láhví?",
+        "answer": "[Obecný základ] Sodnovápenatokřemičité sklo (SiO₂ + Na₂O + CaO) tvoří kolem 90 % světové produkce (okenní tabule, láhve, sklenice). Oxid sodný (Na₂O) slouží jako tavivo, které výrazně snižuje teplotu tavení oproti čistému SiO₂ (1610 °C), zatímco oxid vápenatý (CaO) stabilizuje strukturu a zajišťuje chemickou odolnost proti vodě. Hlinitokřemičitá skla (s přídavkem Al₂O₃) mají vyšší tepelnou a mechanickou odolnost a používají se např. pro chemicky tvrzená krycí skla displejů či vysokoteplotní aplikace.",
+        "keyTerms": [
+          "Obecný základ",
+          "sodnovápenaté sklo",
+          "hlinitokřemičité sklo",
+          "tavivo Na₂O"
+        ],
+        "ref": null
+      },
+      {
+        "id": "umv-00-oq-12",
+        "difficulty": "zaklad",
+        "question": "Jaký je princip lepeného bezpečnostního skla (PVB) a do jaké skupiny kompozitů patří?",
+        "hint": "Jde o spojení anorganického skla a polymerní mezivrstvy.",
+        "answer": "Lepené bezpečnostní sklo patří do skupiny kompozitů polymer / anorganický nekovový materiál. Skládá se ze dvou či více tabulí skla pevně spojených houževnatou průhlednou polymerní fólií PVB (polyvinylbutyral). Při rozbití skla zůstanou střepy přilepené k fólii a nerozletí se do okolí, čímž se zvyšuje bezpečnost (čelní autoskla, skleněná zábradlí, schodiště).",
+        "keyTerms": [
+          "lepené bezpečnostní sklo",
+          "fólie PVB",
+          "kompozit polymer / anorg. nekov"
+        ],
+        "ref": {
+          "file": "ÚMV_11_Kompozitní materiály-1.pdf",
+          "page": 13,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-13",
+        "difficulty": "zaklad",
+        "question": "Jak dělíme keramiku podle přednášky ÚMV 8 a jaké jsou typické výrobky v každé kategorii?",
+        "hint": "Rozlišujeme tři stupně: hrubou, jemnou a technickou keramiku.",
+        "answer": "Keramiku dělíme do tří kategorií: 1) Hrubá keramika — hrnčířské zboží a kamenina. 2) Jemná keramika — kameninové zboží, sanitární porcelán a porcelán. 3) Technická keramika — vysoce zatěžované strojírenské a funkční díly: řezné materiály (břitové destičky), součásti spalovacích motorů, topné elementy a součásti čerpadel.",
+        "keyTerms": [
+          "hrubá keramika",
+          "jemná keramika",
+          "technická keramika"
+        ],
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 25,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-14",
+        "difficulty": "zaklad",
+        "question": "Jak se podle ÚMV 8 třídí dřevo podle tvrdosti a jaké znáte hlavní velkoplošné výrobky ze dřeva?",
+        "hint": "Pozor na zkouškový chyták ohledně dubu a buku! U desek jmenujte OSB, dřevotřísku a sololit.",
+        "answer": "Dřevo se podle tvrdosti dělí na: měkká dřeva (smrk, vrba, topol, lípa), středně tvrdá dřeva (buk, dub, hrušeň — pozor, v ÚMV 8 nepatří mezi tvrdá!) a tvrdá dřeva (habr, javor, eben). Mezi hlavní velkoplošné výrobky ze dřeva patří OSB desky (velké orientované třísky), dřevotřískové desky (jemné třísky s pojivem) a sololit (tvrdá dřevovláknitá deska); pro nosné stavby se využívají také lepené lamelové nosníky.",
+        "keyTerms": [
+          "tvrdost dřeva",
+          "dub a buk (středně tvrdé)",
+          "OSB",
+          "dřevotříska",
+          "sololit"
+        ],
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 21,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-15",
+        "difficulty": "zaklad",
+        "question": "Rozdělte syntetické polymery podle chování za tepla a hustoty síťování (termoplasty, termosety, elastomery).",
+        "hint": "Porovnejte strukturu řetězců, tavitelnost, chování v rozpouštědlech a typické zástupce.",
+        "answer": "1) Termoplasty — nezesíťované (lineární nebo rozvětvené) makromolekuly; jsou tavitelné, opakovaně teplem tvářitelné a rozpustné (př. PE, PP, PS, PVC, PA, PC, PEEK). 2) Termosety (reaktoplasty) — hustě prostorově zesíťované; jsou netavitelné, nerozpustné, v rozpouštědlech nebobtnají a za pokojové teploty jsou tvrdé a křehké (epoxidové, polyesterové, fenolové pryskyřice, PU). 3) Elastomery — řídce zesíťované; jsou netavitelné, nerozpustné, v rozpouštědlech bobtnají a za pokojové teploty jsou měkké a vysoce elastické (přírodní a syntetické kaučuky/pryže).",
+        "keyTerms": [
+          "termoplasty",
+          "termosety (reaktoplasty)",
+          "elastomery",
+          "síťování"
+        ],
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 23,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-16",
+        "difficulty": "zkouska",
+        "question": "Jaký je rozdíl mezi amorfními a semikrystalickými termoplasty z hlediska průhlednosti, teploty tání a zpracování?",
+        "hint": "Uveďte příklady (PS, PMMA, PVC vs. PE, PP, PA) a jednu technologii, kterou nelze použít pro amorfní polymery.",
+        "answer": "Amorfní polymery (PS, PMMA, PVC) mají nahodile uspořádané řetězce, jsou transparentní, křehčí, dobře rozpustné, nemají ostrou teplotu tání T_m (mají jen T_g a širokou zpracovatelskou oblast) a lze je zpracovávat všemi technologiemi kromě zvlákňování. Semikrystalické polymery (PE, PP, PA, POM) obsahují pravidelně uspořádané oblasti, jsou neprůhledné/mléčné, houževnatější, obtížně rozpustné, mají ostrou teplotu tání T_m s úzkou zpracovatelskou oblastí a jsou vláknotvorné.",
+        "keyTerms": [
+          "amorfní polymery",
+          "semikrystalické polymery",
+          "zvlákňování",
+          "T_g a T_m"
+        ],
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 10,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-17",
+        "difficulty": "zaklad",
+        "question": "Jak je rozdělena pyramida termoplastů podle teplotní odolnosti a spotřeby? Uveďte zástupce každé úrovně.",
+        "hint": "Tři patra: standardní (<90 °C), konstrukční (<140 °C) a vysokoteplotní/speciální (>140 °C).",
+        "answer": "Pyramida termoplastů má tři patra: 1) Standardní plasty (do ~90 °C, největší spotřeba ~115 mil. t/rok): PE-HD, PE-LD, PE-LLD, PP, PS, PVC, PET. 2) Konstrukční/technické plasty (do ~140 °C, ~9 mil. t/rok): PA, POM, PC, PMMA, ABS, PBT, SAN. 3) Vysokoteplotní/speciální plasty (nad 140 °C, <1 mil. t/rok, nejdražší): PEEK (PAEK), PPS, LCP, PI, PAI, PSU, PES, PEI.",
+        "keyTerms": [
+          "pyramida termoplastů",
+          "standardní plasty",
+          "konstrukční plasty",
+          "vysokoteplotní plasty"
+        ],
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 31,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-18",
+        "difficulty": "zaklad",
+        "question": "Jaký je rozdíl mezi výztuží a plnivem v polymerních kompozitech a jaké jsou hlavní druhy vláknitých výztuží?",
+        "hint": "Výztuž má vláknitý charakter a zvedá pevnost/tuhost; plnivo je částicové a hlavně zlevňuje nebo upravuje smrštění.",
+        "answer": "Výztužné materiály mají obvykle vláknitý charakter a zásadně zlepšují mechanické (pevnost, modul E) a tepelné vlastnosti kompozitu — hlavní druhy jsou skelná vlákna (levná, R_m 3000–5000 MPa), uhlíková vlákna (extrémní modul E až 700 GPa a pevnost), aramidová vlákna (Kevlar — vysoká houževnatost a pevnost) a kovová vlákna (vodivost). Plniva mají většinou částicový charakter (mletý vápenec, křída, mastek, jíl, silika) a mechanické vlastnosti významně nezvyšují — slouží ke snížení ceny, úpravě smrštění nebo vzhledu.",
+        "keyTerms": [
+          "výztuž",
+          "plnivo",
+          "skelná vlákna",
+          "uhlíková vlákna",
+          "aramidová vlákna"
+        ],
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 43,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-19",
+        "difficulty": "zkouska",
+        "question": "Jak pracuje sendvičová konstrukce při ohybu a proč má mnohonásobně vyšší tuhost než plný laminát?",
+        "hint": "Rozlišujte funkci potahů a jádra a připomeňte poměr tuhosti a hmotnosti při tloušťce 4t.",
+        "answer": "Sendvičová konstrukce se skládá ze dvou tenkých, tuhých a pevných potahů (Al, uhlíkový či skelný laminát) přilepených adhezivní vrstvou k lehkému jádru (pěna, voština). Při ohybu přenášejí potahy normálové napětí (tah a tlak), zatímco jádro přenáší smykové napětí a udržuje potahy od sebe (zvyšuje kvadratický moment průřezu). Při zvětšení tloušťky na 4t oproti plnému laminátu vzroste tuhost 37× a pevnost 9,25× při nárůstu hmotnosti o pouhých 6 % (1,06×).",
+        "keyTerms": [
+          "sendvičová konstrukce",
+          "potahy (normálové napětí)",
+          "jádro (smyk)",
+          "37× tuhost"
+        ],
+        "ref": {
+          "file": "ÚMV_11_Kompozitní materiály-1.pdf",
+          "page": 18,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-20",
+        "difficulty": "zaklad",
+        "question": "Jaký je základní rozdíl mezi ocelí a litinou z hlediska obsahu uhlíku, struktury a zpracovatelnosti?",
+        "hint": "Hranice 2,11 % C v diagramu Fe–Fe₃C; tváření vs. lití.",
+        "answer": "Hranicí mezi ocelí a litinou je maximální rozpustnost uhlíku v austenitu (bod E diagramu Fe–Fe₃C: 2,11–2,14 % C, zjednodušeně 2,1 % C). Oceli mají do 2,1 % C (uhlík je vázán jako cementit Fe₃C), jsou dobře tvárné za tepla i za studena a tvoří páteř nosných konstrukcí. Litiny mají nad 2,1 % C (typicky 2,5–4,3 % C), mají nižší teplotu tání (kolem eutektika 1147 °C) a výbornou zabíhavost pro odlévání, ale nejsou tvárné; uhlík obsahují jako grafit (šedé, tvárné) nebo cementit (bílé litiny).",
+        "keyTerms": [
+          "ocel",
+          "litina",
+          "hranice 2,11 % C",
+          "grafit vs. cementit"
+        ],
+        "ref": {
+          "file": "ÚMV_3_Železné kovy , slitiny Fe+C.pdf",
+          "page": 18,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-21",
+        "difficulty": "zaklad",
+        "question": "Stručně charakterizujte pět hlavních fází a strukturních směsí diagramu Fe–Fe₃C (ferit, austenit, cementit, perlit, ledeburit).",
+        "hint": "Rozlišujte jednofázové složky (F, A, Fe₃C) od dvoufázových směsí (P, L).",
+        "answer": "Jednofázové složky: Ferit (F) = intersticiální tuhý roztok C v Feα (BCC, max. 0,018 % C, měkký, tvárný, feromagnetický). Austenit (A) = tuhý roztok C v Feγ (FCC, max. 2,11 % C, tvárný, nemagnetický). Cementit (Fe₃C) = karbid železa (6,68 % C, extrémně tvrdý a křehký). Dvoufázové směsi: Perlit (P) = eutektoidní lamelární směs feritu a cementitu (0,765 % C, vzniká při 727 °C). Ledeburit (L) = eutektická směs (4,3 % C, vzniká při 1147 °C; nad A₁ je A + Fe₃C, pod A₁ se mění na P + Fe₃C).",
+        "keyTerms": [
+          "ferit",
+          "austenit",
+          "cementit",
+          "perlit",
+          "ledeburit"
+        ],
+        "ref": {
+          "file": "ÚMV_3_Železné kovy , slitiny Fe+C.pdf",
+          "page": 35,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-22",
+        "difficulty": "zaklad",
+        "question": "Jak se podle staršího českého značení ČSN dělí třídy ocelí 10 až 19 a co je zvláštního na třídě 18?",
+        "hint": "10–11 obvyklé, 12–16 ušlechtilé, 17 korozivzdorné, 18 = ?, 19 nástrojové.",
+        "answer": "Třídy 10 a 11 jsou nelegované konstrukční oceli obvyklých jakostí, třída 12 ušlechtilé uhlíkové oceli, třídy 13–16 konstrukční nízkolegované a střednělegované oceli (k zušlechťování, cementování, nitridování), třída 17 vysoce legované oceli (korozivzdorné, žáruvzdorné) a třída 19 nástrojové oceli (uhlíkové, slitinové, rychlořezné). Zvláštností je třída 18 — nejedná se o klasické oceli, ale o slinuté karbidy vyrobené práškovou metalurgií (≥ 94 % karbidů WC/TiC/TaC pojených kobaltem).",
+        "keyTerms": [
+          "třídy ocelí 10–19",
+          "ČSN",
+          "třída 18 slinuté karbidy"
+        ],
+        "ref": {
+          "file": "ÚMV_4_Oceli, třídění, použití.pdf",
+          "page": 15,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-23",
+        "difficulty": "zaklad",
+        "question": "Jaký je rozdíl mezi žíháním, kalením, popouštěním, zušlechťováním a chemicko-tepelným zpracováním (ChTZ)?",
+        "hint": "Zaměřte se na rychlost chlazení, vznikající strukturu a cíl každého procesu.",
+        "answer": "Žíhání používá pomalé chlazení k dosažení rovnovážné struktury (odstranění pnutí, zjemnění zrna normalizací, změkčení pro obrábění). Kalení je rychlé ochlazení z austenitu nad kritickou rychlost za vzniku velmi tvrdého, ale křehkého martenzitu. Popouštění následuje po kalení (ohřev pod A₁) ke snížení vnitřních pnutí a křehkosti. Zušlechťování je kombinace kalení + vysokého popouštění pro optimální poměr pevnosti a houževnatosti. ChTZ (cementování C, nitridování N) difuzně sytí povrchovou vrstvu, takže díl má tvrdý otěruvzdorný povrch a houževnaté jádro.",
+        "keyTerms": [
+          "žíhání",
+          "kalení",
+          "martenzit",
+          "popouštění",
+          "zušlechťování",
+          "ChTZ"
+        ],
+        "ref": {
+          "file": "ÚMV_5,6_Tepelné zpracování ocelí, ChTZ, MTZ.pdf",
+          "page": 5,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-24",
+        "difficulty": "zaklad",
+        "question": "Jak rozdělujeme neželezné kovy a jaký je rozdíl mezi mosazí a bronzem?",
+        "hint": "Lehké (Al, Mg, Ti) vs. těžké (Cu, Ni, Zn, Pb, Sn) vs. drahé/žáruvzdorné; slitiny mědi.",
+        "answer": "Neželezné kovy se nejčastěji dělí podle hustoty a použití na lehké kovy (Al, Mg, Ti — nízká hustota, vysoká měrná pevnost), těžké kovy (Cu, Ni, Zn, Pb, Sn — dobrá elektrická/tepelná vodivost, korozní odolnost, kluzné vlastnosti) a kovy žáruvzdorné či drahé (W, Mo, Au, Ag, Pt). U slitin mědi je mosaz slitina mědi se zinkem (Cu–Zn), zatímco bronz je slitina mědi s cínem (Cu–Sn) případně s jinými prvky kromě zinku (např. hliníkový, beryliový bronz).",
+        "keyTerms": [
+          "neželezné kovy",
+          "lehké kovy Al/Mg/Ti",
+          "mosaz Cu–Zn",
+          "bronz Cu–Sn"
+        ],
+        "ref": {
+          "file": "ÚMV_7_Neželezné kovy.pdf",
+          "page": 3,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-25",
+        "difficulty": "zaklad",
+        "question": "Vysvětlete rozdíl mezi čtyřmi základními mechanickými pojmy: pevnost, tuhost, tvrdost a houževnatost.",
+        "hint": "Každý pojem spojte s konkrétní veličinou (R_m, E, HV/HRC, KCV) a názorným příkladem.",
+        "answer": "1) Tuhost (modul pružnosti E) je odpor materiálu proti pružné deformaci (jak málo se díl prohne). 2) Pevnost (R_e, R_m) je maximální napětí, které materiál vydrží bez trvalé deformace nebo porušení. 3) Tvrdost (HBW, HV, HRC, Shore) je odpor povrchu proti vnikání cizího tělesa či poškrábání. 4) Houževnatost (KCV) je schopnost materiálu pohltit mechanickou energii plastickou deformací před lomem (opak křehkosti). Např. sklo je tvrdé a tuhé, ale má velmi nízkou houževnatost.",
+        "keyTerms": [
+          "tuhost E",
+          "pevnost R_m",
+          "tvrdost",
+          "houževnatost KCV"
+        ],
+        "ref": {
+          "file": "ÚMV_12_Mechanické vlastnosti_Statické zkoušky-1.pdf",
+          "page": 4,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-26",
+        "difficulty": "zaklad",
+        "question": "Jaké hlavní charakteristiky získáme ze statické tahové zkoušky a kdy používáme smluvní mez kluzu R_p0,2?",
+        "hint": "Tahový diagram σ–ε: modul pružnosti, mez kluzu, mez pevnosti, tažnost a kontrakce.",
+        "answer": "Ze statické tahové zkoušky získáme modul pružnosti v tahu E (tuhost v Hookeově oblasti), mez kluzu R_e (počátek výrazné plastické deformace), mez pevnosti R_m = F_m / S_0 (maximální smluvní napětí), tažnost A a kontrakci Z (charakteristiky tvárnosti). Smluvní mez kluzu R_p0,2 se používá u materiálů, které nemají na křivce σ–ε výraznou mez kluzu (např. slitiny Al, austenitické a kalené oceli) — odpovídá napětí, při němž vznikne 0,2 % trvalého prodloužení.",
+        "keyTerms": [
+          "tahová zkouška",
+          "E",
+          "R_e",
+          "R_p0,2",
+          "R_m",
+          "tažnost A"
+        ],
+        "ref": {
+          "file": "ÚMV_12_Mechanické vlastnosti_Statické zkoušky-1.pdf",
+          "page": 16,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-27",
+        "difficulty": "zkouska",
+        "question": "Co je cílem Charpyho rázové zkoušky, co vyjadřuje tranzitní teplota t_T a proč je důležitá únava materiálu?",
+        "hint": "Vrubová houževnatost KCV, přechod z tvárného na křehký lom u BCC ocelí, Wöhlerova křivka.",
+        "answer": "Charpyho rázová zkouška (těleso 10×10×55 mm s V-vrubem) zjišťuje nárazovou práci K a vrubovou houževnatost KCV, tedy odolnost proti křehkému porušení při rázovém zatížení a přítomnosti vrubu. Tranzitní teplota t_T udává teplotu přechodu z houževnatého na křehký (štěpný) lom u BCC ocelí a vymezuje spodní bezpečnou provozní teplotu. Únava materiálu je porušení vlivem opakovaného cyklického zatěžování hluboko pod mezí pevnosti (tři fáze: iniciace trhliny → šíření → náhlý dolom), vyhodnocuje se Wöhlerovou křivkou.",
+        "keyTerms": [
+          "Charpyho zkouška",
+          "KCV",
+          "tranzitní teplota t_T",
+          "únava",
+          "Wöhlerova křivka"
+        ],
+        "ref": {
+          "file": "ÚMV_13_Mechanické vlastnosti_Dynamické zkoušky.pdf",
+          "page": 8,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-oq-28",
+        "difficulty": "zaklad",
+        "question": "Porovnejte hlavní metody měření tvrdosti (Brinell, Vickers, Rockwell, Shore a Mohs) podle principu a vhodných materiálů.",
+        "hint": "Indentor (kulička vs. jehlan 136° vs. kužel), optické měření vs. hloubka vtisku, plasty vs. minerály.",
+        "answer": "Mohsova stupnice (1–10) je vrypová metoda pro minerály. Brinell (HBW) vtlačuje tvrdokovovou kuličku a měří průměr vtisku — vhodný pro měkké oceli, litiny a neželezné kovy. Vickers (HV) vtlačuje čtyřboký diamantový jehlan (136°) a měří úhlopříčky — univerzální pro měkké i extrémně tvrdé materiály a tenké vrstvy. Rockwell (HRA/HRB/HRC) měří přímo hloubku vtisku po předběžném zatížení bez optiky (rychlá sériová kontrola; HRC diamantový kužel pro kalené oceli). Shore (A pro měkké pryže, D pro tvrdé plasty) používá pružinový durometr pro polymery.",
+        "keyTerms": [
+          "Brinell HBW",
+          "Vickers HV",
+          "Rockwell HRC",
+          "Shore A/D",
+          "Mohs"
+        ],
+        "ref": {
+          "file": "ÚMV_14_Mechanické vlastnosti_Tvrdost.pdf",
+          "page": 6,
+          "kind": "pdf"
+        }
+      }
+    ],
+    "quiz": [
+      {
+        "id": "umv-00-q-1",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Do jakých tří hlavních větví se podle přednášky ÚMV 8 dělí konstrukční materiály?",
+        "options": [
+          "Kovové materiály, nekovové materiály (NKM) a kompozity",
+          "Železné kovy, plasty a dřevo",
+          "Krystalické, kapalné a plynné materiály",
+          "Konstrukční, nástrojové a izolační materiály"
+        ],
+        "correct": 0,
+        "explanation": "Základní rozdělení konstrukčních materiálů tvoří materiály kovové, materiály nekovové (polymery, dřevo, keramika, sklo) a kompozity.",
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 3,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-2",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která dvojice patří mezi ANORGANICKÉ nekovové konstrukční materiály (NKM)?",
+        "options": [
+          "Dřevo a přírodní kaučuk",
+          "Keramika a sklo",
+          "Termoplasty a reaktoplasty",
+          "Celulóza a bavlna"
+        ],
+        "correct": 1,
+        "explanation": "Anorganické NKM jsou především keramika a sklo; polymery a dřevo patří mezi organické nekovové materiály.",
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 25,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-3",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která vlastnost je nejtypičtější pro keramiku a sklo oproti kovům?",
+        "options": [
+          "Vysoká plastická tvárnost za studena",
+          "Vysoká elektrická vodivost",
+          "Vysoká tvrdost, tepelná/chemická odolnost a křehkost",
+          "Nízká teplota tání pod 200 °C"
+        ],
+        "correct": 2,
+        "explanation": "Iontové a kovalentní vazby v keramice a skle zajišťují vysokou tvrdost, elektroizolaci a tepelnou stálost, ale také výraznou křehkost.",
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 25,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-4",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Čím se odlišuje amorfní pevná látka (např. sklo, PS) od krystalické látky (např. čistý kov)?",
+        "options": [
+          "Amorfní látka má pravidelnou 3D mřížku a ostrou teplotu tání",
+          "Amorfní látka nemá dalekodosahovou mřížku a měkne pozvolna kolem T_g bez ostré T_m",
+          "Amorfní látka vždy vede elektrický proud",
+          "Krystalická látka je vždy průhledná"
+        ],
+        "correct": 1,
+        "explanation": "Amorfní látky mají jen krátkodosahové uspořádání atomů/molekul, takže postrádají ostrou teplotu tání T_m a měknou přes teplotu skelného přechodu T_g.",
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 27,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-5",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která skupina materiálů má obecně NEJNIŽŠÍ hustotu a zároveň velmi dobrou tvarovatelnost?",
+        "options": [
+          "Železné kovy",
+          "Technická keramika",
+          "Polymery (plasty a elastomery)",
+          "Slinuté karbidy"
+        ],
+        "correct": 2,
+        "explanation": "Polymery mají nejnižší hustotu (~0,9–1,5 g/cm³) a snadno se tvarují vstřikováním, vytlačováním či lisováním.",
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 32,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-6",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Co vyjadřuje specifická pevnost R_ms = R_m / ρ?",
+        "options": [
+          "Pevnost materiálu při teplotě 0 °C",
+          "Poměr meze pevnosti k hustotě materiálu (pevnost vztažená k hmotnosti)",
+          "Poměr tvrdosti k modulu pružnosti",
+          "Pevnost po 10⁷ únavových cyklech"
+        ],
+        "correct": 1,
+        "explanation": "Specifická pevnost R_ms porovnává únosnost materiálů vzhledem k jejich hmotnosti — vynikají v ní vláknové kompozity a lehké kovy.",
+        "ref": {
+          "file": "ÚMV_11_Kompozitní materiály-1.pdf",
+          "page": 200,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-7",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která z následujících skupin materiálů je energeticky NEJMÉNĚ náročná na výrobu (v kg ropného ekvivalentu)?",
+        "options": [
+          "Hořčík a hliník (Mg, Al)",
+          "Měď (Cu)",
+          "Běžné plasty jako PP a PE",
+          "Železo a ocel (Fe)"
+        ],
+        "correct": 2,
+        "explanation": "Podle přehledu ÚMV 9 vyžaduje výroba PP (~1) a PE (~1,5–2) několikanásobně méně energie než výroba Fe (~8), Cu (~12), Al (~14) či Mg (~19).",
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 32,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-8",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jakou hlavní funkci plní matrice v klasickém vláknovém kompozitu?",
+        "options": [
+          "Nese 100 % tahového napětí bez účasti vláken",
+          "Drží výztuž v dané poloze, přenáší do ní napětí a chrání ji před okolím",
+          "Zvyšuje hustotu dílu pro lepší stabilitu",
+          "Slouží výhradně k barvení povrchu"
+        ],
+        "correct": 1,
+        "explanation": "Matrice obklopuje a chrání výztužná vlákna, dává dílu tvar a rozvádí vnější zatížení do pevné výztuže.",
+        "ref": {
+          "file": "ÚMV_11_Kompozitní materiály-1.pdf",
+          "page": 17,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-9",
+        "type": "mcq",
+        "difficulty": "zkouska",
+        "source": "PDF",
+        "question": "Který materiál kombinuje kovovou vodivost s nízkou hustotou (~2,7 g/cm³) a FCC mřížkou?",
+        "options": [
+          "Hliník (Al)",
+          "Wolfram (W)",
+          "Ocel tř. 11",
+          "Polystyren (PS)"
+        ],
+        "correct": 0,
+        "explanation": "Hliník je typický lehký neželezný kov s mřížkou FCC (K12), dobrou vodivostí a výbornou tvárností.",
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 40,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-10",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která chemická vazba je NESMĚROVÁ a je tvořena kationty obklopenými delokalizovaným elektronovým plynem?",
+        "options": [
+          "Iontová (heteropolární) vazba",
+          "Kovalentní (homeopolární) vazba",
+          "Kovová vazba",
+          "Vodíkový můstek"
+        ],
+        "correct": 2,
+        "explanation": "Kovová vazba je nesměrová, valenční elektrony se volně pohybují v elektronovém plynu mezi 8–16 kationty → vodiče a tvárnost.",
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 19,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-11",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jaký alternativní název se v přednášce ÚMV 1 používá pro KOVALENTNÍ vazbu?",
+        "options": [
+          "Heteropolární vazba",
+          "Homeopolární vazba",
+          "Nesměrová vazba",
+          "Disperzní vazba"
+        ],
+        "correct": 1,
+        "explanation": "Kovalentní vazba = homeopolární (sdílení elektronových párů); iontová vazba = heteropolární (přenos elektronů).",
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 20,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-12",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Mezi jakými atomy typicky vzniká iontová (heteropolární) vazba, např. v NaCl?",
+        "options": [
+          "Mezi dvěma stejnými atomy vzácného plynu",
+          "Mezi atomy s velkým rozdílem elektronegativit (přenos elektronu → kationt + aniont)",
+          "Pouze mezi atomy uhlíku v diamantu",
+          "Pouze v kapalném plazmatu"
+        ],
+        "correct": 1,
+        "explanation": "Velký rozdíl elektronegativit vede k předání valenčního elektronu (Na → Na⁺, Cl → Cl⁻) a elektrostatickému poutání iontů.",
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 21,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-13",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "Obecný základ",
+        "question": "[Obecný základ] Jaké vazby poutají sousední polymerní řetězce k sobě v běžných termoplastech (např. PE, PP)?",
+        "options": [
+          "Kovová vazba",
+          "Slabé sekundární (van der Waalsovy) vazby",
+          "Iontová vazba mezi kationty železa",
+          "Jaderná silná interakce"
+        ],
+        "correct": 1,
+        "explanation": "Uvnitř řetězce drží atomy uhlíku silná kovalentní vazba, ale mezi jednotlivými řetězci termoplastu působí slabé sekundární (van der Waalsovy, příp. vodíkové) vazby — proto termoplasty při ohřevu měknou.",
+        "ref": null
+      },
+      {
+        "id": "umv-00-q-14",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "Obecný základ",
+        "question": "[Obecný základ] Které pořadí přibližně odpovídá klesající pevnosti (energii) chemických vazeb?",
+        "options": [
+          "Van der Waalsova > kovová > kovalentní",
+          "Kovalentní / iontová > kovová > vodíkový můstek > van der Waalsova",
+          "Vodíkový můstek > iontová > kovalentní",
+          "Všechny vazby mají stejnou energii"
+        ],
+        "correct": 1,
+        "explanation": "Primární vazby (kovalentní, iontová, kovová) jsou řádově silnější než sekundární vazby (vodíkové můstky a van der Waalsovy síly).",
+        "ref": null
+      },
+      {
+        "id": "umv-00-q-15",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Kolik celkem existuje Bravaisových krystalových mřížek v 7 krystalových soustavách?",
+        "options": [
+          "7",
+          "12",
+          "14",
+          "24"
+        ],
+        "correct": 2,
+        "explanation": "Kombinací 7 krystalových soustav a typů centrování (P, C, I, F) vzniká přesně 14 Bravaisových mřížek.",
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 38,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-16",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Kolik efektivních atomů připadá na jednu elementární buňku mřížky BCC (K8) a jaké je její prostorové zaplnění?",
+        "options": [
+          "1 atom a 52 %",
+          "2 atomy a 68 %",
+          "4 atomy a 74 %",
+          "6 atomů a 74 %"
+        ],
+        "correct": 1,
+        "explanation": "BCC (prostorově středěná): 8 × 1/8 + 1 = 2 atomy na buňku, koordinační číslo 8, prostorové zaplnění 68 %.",
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 39,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-17",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která krystalová mřížka zajišťuje kovům (např. Cu, Al, Au, Feγ) nejvyšší tvárnost a zaplnění 74 % se 4 atomy v buňce?",
+        "options": [
+          "BCC (K8)",
+          "FCC (K12)",
+          "Primitivní kubická (P)",
+          "Triklinická"
+        ],
+        "correct": 1,
+        "explanation": "FCC (kubická plošně středěná, K12) má 4 atomy/buňku, zaplnění 74 % a velký počet skluzových systémů → vynikající tvárnost.",
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 40,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-18",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Který typ poruchy krystalové mřížky je 1D (čárová) a zásadně umožňuje plastickou deformaci kovů?",
+        "options": [
+          "Vakance",
+          "Dislokace (hranová a šroubová)",
+          "Hranice zrn",
+          "Pór / dutina"
+        ],
+        "correct": 1,
+        "explanation": "Dislokace jsou 1D čárové poruchy; jejich pohyb (skluz) umožňuje plastickou deformaci při napětích řádově nižších než teoretická pevnost.",
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 47,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-19",
+        "type": "mcq",
+        "difficulty": "zkouska",
+        "source": "PDF",
+        "question": "Který popis správně definuje polymorfii (alotropii) železa při ohřevu?",
+        "options": [
+          "Feα (FCC) → Feγ (BCC) → Feδ (HCP)",
+          "Feα (BCC, do ~912 °C) → Feγ (FCC, 912–1392 °C) → Feδ (BCC, 1392–1538 °C)",
+          "Železo nemění krystalovou mřížku až do tavení",
+          "Feα (HCP) → Feγ (FCC) → Feδ (amorfní)"
+        ],
+        "correct": 1,
+        "explanation": "Čisté železo přechází z Feα (BCC) při ~912 °C na Feγ (FCC) a při 1392 °C opět na BCC modifikaci Feδ s větším mřížkovým parametrem.",
+        "ref": {
+          "file": "ÚMV_1_Stavby atomu, struktura krystalických látek, poruchy.pdf",
+          "page": 42,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-20",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která skupina skel je vyrobena z čistého křemene SiO₂ (T_t = 1610 °C) a vyniká propustností pro UV záření?",
+        "options": [
+          "Olovnatokřemičité (křišťálové) sklo",
+          "Křemičité sklo",
+          "Borokřemičité (varné) sklo",
+          "Sodnovápenaté sklo"
+        ],
+        "correct": 1,
+        "explanation": "Křemičitá skla z čistého SiO₂ (T_t = 1610 °C) výborně propouštějí UV záření a používají se na optická vlákna či baňky halogenových lamp.",
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 26,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-21",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Kolik oxidu olovnatého (PbO) obvykle obsahují olovnatokřemičitá (křišťálová) skla a jakou radiační vlastnost mají?",
+        "options": [
+          "1–3 % PbO; propouštějí UV záření",
+          "18–35 % PbO; mají vysoký index lomu a pohlcují RTG záření",
+          "60–80 % PbO; jsou magnetická",
+          "Neobsahují žádný PbO, pouze oxid boritý"
+        ],
+        "correct": 1,
+        "explanation": "Křišťálová (olovnatokřemičitá) skla obsahují 18–35 % PbO místo Ca složek, což jim dává vysoký lesk/index lomu i schopnost stínit RTG záření.",
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 26,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-22",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která skupina skel je označována jako „varné sklo“ pro svou odolnost přímému zahřívání a vysokou chemickou odolnost?",
+        "options": [
+          "Olovnatokřemičité sklo",
+          "Borokřemičité (boritokřemičité) sklo",
+          "Sodnovápenaté obalové sklo",
+          "Pěnové izolační sklo"
+        ],
+        "correct": 1,
+        "explanation": "Borokřemičitá skla (např. laboratorní baňky, kádinky, pečicí nádoby, farmacie) jsou tvrdá, koroziodolná a snášejí přímý ohřev.",
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 27,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-23",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "Obecný základ",
+        "question": "[Obecný základ] Která skupina skel tvoří drtivou většinu (~90 %) běžných okenních tabulí a nápojových láhví?",
+        "options": [
+          "Čisté křemenné sklo (100 % SiO₂)",
+          "Olovnaté křišťálové sklo",
+          "Sodnovápenatokřemičité sklo (SiO₂ + Na₂O + CaO)",
+          "Speciální optické fluoridové sklo"
+        ],
+        "correct": 2,
+        "explanation": "Sodnovápenaté sklo je levné a snadno zpracovatelné díky tavivu Na₂O a stabilizátoru CaO — používá se na okna, sklenice a láhve.",
+        "ref": null
+      },
+      {
+        "id": "umv-00-q-24",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Co tvoří mezivrstvu v lepeném bezpečnostním skle, která při rozbití udrží střepy pohromadě?",
+        "options": [
+          "Ocelová mřížka",
+          "Polymerní fólie PVB",
+          "Vrstva tekutého olova",
+          "Křemenný prášek"
+        ],
+        "correct": 1,
+        "explanation": "Lepené bezpečnostní sklo spojuje skleněné tabule pomocí průhledné polymerní fólie PVB.",
+        "ref": {
+          "file": "ÚMV_11_Kompozitní materiály-1.pdf",
+          "page": 13,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-25",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Do které kategorie keramiky podle ÚMV 8 patří řezné břitové destičky, topné elementy a součásti spalovacích motorů?",
+        "options": [
+          "Hrubá keramika",
+          "Jemná keramika",
+          "Technická keramika",
+          "Stavební hrnčířská keramika"
+        ],
+        "correct": 2,
+        "explanation": "Technická keramika pokrývá vysoce namáhané funkční a strojírenské díly (řezné materiály, motory, topné elementy, čerpadla).",
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 25,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-26",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Které výrobky řadí přednáška ÚMV 8 do JEMNÉ keramiky?",
+        "options": [
+          "Hrnčířské zboží a cihly",
+          "Kameninové zboží, sanitární porcelán a porcelán",
+          "Řezné destičky a součásti čerpadel",
+          "Optická vlákna a halogenové baňky"
+        ],
+        "correct": 1,
+        "explanation": "Jemná keramika = kameninové zboží, sanitární porcelán a porcelán (hrubá = hrnčířské zboží a kamenina).",
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 25,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-27",
+        "type": "mcq",
+        "difficulty": "zkouska",
+        "source": "PDF",
+        "question": "POZOR CHYTÁK (ÚMV 8): Do které skupiny tvrdosti dřeva patří DUB a BUK?",
+        "options": [
+          "Měkká dřeva",
+          "Středně tvrdá dřeva",
+          "Tvrdá dřeva",
+          "Extrémně měkká dřeva"
+        ],
+        "correct": 1,
+        "explanation": "V klasifikaci ÚMV 8 patří buk, dub a hrušeň mezi STŘEDNĚ TVRDÁ dřeva! Mezi tvrdá dřeva patří habr, javor a eben.",
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 21,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-28",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která trojice dřev patří podle ÚMV 8 mezi TVRDÁ dřeva?",
+        "options": [
+          "Smrk, topol, lípa",
+          "Dub, buk, hrušeň",
+          "Habr, javor, eben",
+          "Vrba, borovice, smrk"
+        ],
+        "correct": 2,
+        "explanation": "Tvrdá dřeva dle ÚMV 8: habr, javor, eben. (Měkká: smrk, vrba, topol, lípa; středně tvrdá: buk, dub, hrušeň.)",
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 21,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-29",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jaký je rozdíl mezi OSB deskou a sololitem?",
+        "options": [
+          "OSB je z velkých orientovaných třísek, sololit je tvrdá dřevovláknitá deska z rozvlákněného dřeva",
+          "OSB je z masivních hranolů, sololit je z kůry",
+          "Sololit je keramická deska, OSB je plastová deska",
+          "Mezi OSB a sololitem není žádný rozdíl"
+        ],
+        "correct": 0,
+        "explanation": "Velkoplošné výrobky ze dřeva: OSB (velké orientované třísky) > dřevotříska (jemné třísky) > sololit (dřevěná vlákna).",
+        "ref": {
+          "file": "ÚMV_8_NKM_Dřevo, keramika sklo.pdf",
+          "page": 23,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-30",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která skupina syntetických polymerů má nezesíťované řetězce a lze ji opakovaně tavit a tvářet teplem?",
+        "options": [
+          "Reaktoplasty (termosety)",
+          "Termoplasty",
+          "Vulkanizované elastomery",
+          "Slinuté karbidy"
+        ],
+        "correct": 1,
+        "explanation": "Termoplasty (PE, PP, PS, PVC, PA, PC, PEEK) mají lineární/rozvětvené nezesíťované řetězce, takže jsou tavitelné.",
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 23,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-31",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jak se liší elastomery od termosetů (reaktoplastů) v organických rozpouštědlech?",
+        "options": [
+          "Obě skupiny se okamžitě úplně rozpustí",
+          "Elastomery (řídce zesíťované) bobtnají, zatímco termosety (hustě zesíťované) nebobtnají",
+          "Termosety bobtnají a elastomery se rozpouštějí",
+          "Elastomery jsou tavitelné a termosety nikoli"
+        ],
+        "correct": 1,
+        "explanation": "Obě skupiny jsou zesíťované (netavitelné a nerozpustné), ale řídká síť elastomerů umožňuje bobtnání, kdežto hustá síť termosetů bobtnání brání.",
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 23,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-32",
+        "type": "mcq",
+        "difficulty": "zkouska",
+        "source": "PDF",
+        "question": "Kterou technologií NELZE zpracovávat čistě amorfní polymery (např. PS, PMMA, PVC)?",
+        "options": [
+          "Vstřikováním",
+          "Vytlačováním",
+          "Zvlákňováním",
+          "Tepelným tvarováním (vakuováním)"
+        ],
+        "correct": 2,
+        "explanation": "Amorfní polymery lze zpracovávat všemi běžnými technologiemi s výjimkou zvlákňování — vláknotvorné jsou semikrystalické polymery (PA, PE, PP).",
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 10,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-33",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Které tři chemické reakce slouží k výrobě (syntéze) syntetických polymerů z monomerů?",
+        "options": [
+          "Polymerace, polyadice a polykondenzace",
+          "Kalení, popouštění a žíhání",
+          "Sintrování, lití a kování",
+          "Oxidace, redukce a neutralizace"
+        ],
+        "correct": 0,
+        "explanation": "Syntetické polymery se vyrábějí polymerací, polyadicí a polykondenzací.",
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 4,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-34",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Které z následujících plastů patří v pyramidě termoplastů do špičkové skupiny VYSOKOTEPLOTNÍCH (nad 140 °C)?",
+        "options": [
+          "PE-LD, PE-HD, PS",
+          "PVC, PP, HIPS",
+          "PEEK (PAEK), PPS, LCP, PEI",
+          "Přírodní kaučuk a celulóza"
+        ],
+        "correct": 2,
+        "explanation": "Vysokoteplotní/speciální termoplasty nad 140 °C tvoří špičku pyramidy (PEEK, PPS, LCP, PES, PSU, PEI, PI, PAI).",
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 31,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-35",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jaký je hlavní rozdíl mezi výztuží (např. skelná/uhlíková vlákna) a plnivem (např. křída, mastek) v plastech?",
+        "options": [
+          "Výztuž (vláknitá) zásadně zvyšuje pevnost a tuhost; plnivo (částicové) hlavně zlevňuje bez výrazného růstu pevnosti",
+          "Plnivo vždy zvyšuje pevnost více než uhlíková vlákna",
+          "Výztuž slouží jen k obarvení polymeru",
+          "Plniva se používají jen do ocelí"
+        ],
+        "correct": 0,
+        "explanation": "Výztužné materiály mají vláknitý charakter a zvedají mechanické/tepelné vlastnosti; plniva jsou částicová a upravují cenu či smrštění.",
+        "ref": {
+          "file": "ÚMV_9_Polymerni_mat_rozdeleni_vlastnosti_struktura.pdf",
+          "page": 43,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-36",
+        "type": "mcq",
+        "difficulty": "zkouska",
+        "source": "PDF",
+        "question": "Co přenášejí POTAHY a co přenáší JÁDRO v sendvičové konstrukci při ohybu?",
+        "options": [
+          "Potahy přenášejí smyk, jádro přenáší tah a tlak",
+          "Potahy přenášejí normálové napětí (tah/tlak), lehké jádro přenáší smykové napětí",
+          "Jádro nese veškeré zatížení, potahy jsou jen dekorativní",
+          "Potahy i jádro nesou pouze krut"
+        ],
+        "correct": 1,
+        "explanation": "Tenké pevné potahy na vnějších stranách nesou tah a tlak (normálové napětí), lehké jádro (voština, pěna) nese smyk a drží rozteč potahů.",
+        "ref": {
+          "file": "ÚMV_11_Kompozitní materiály-1.pdf",
+          "page": 19,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-37",
+        "type": "mcq",
+        "difficulty": "zkouska",
+        "source": "PDF",
+        "question": "Kolikrát vzroste tuhost sendvičové desky tloušťky 4t oproti plnému laminátu tloušťky t (při nárůstu hmotnosti jen o 6 %)?",
+        "options": [
+          "2×",
+          "7×",
+          "15×",
+          "37×"
+        ],
+        "correct": 3,
+        "explanation": "Oproti plnému laminátu t má sendvič 2t tuhost 7× (hmotnost 1,03×) a sendvič 4t tuhost 37× a pevnost 9,25× (hmotnost jen 1,06×).",
+        "ref": {
+          "file": "ÚMV_11_Kompozitní materiály-1.pdf",
+          "page": 18,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-38",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Co jsou slinuté karbidy (třída 18) a jak se mění jejich vlastnosti při zvýšení obsahu pojiva (kobaltu Co)?",
+        "options": [
+          "Jsou to nerezové oceli; více Co zvyšuje tvrdost",
+          "Kompozity práškové metalurgie (≥ 94 % karbidů W, Ti, Ta + Co); více Co zvyšuje houževnatost, ale snižuje tvrdost",
+          "Plastové kompozity se skelnými vlákny",
+          "Šedé litiny s kuličkovým grafitem"
+        ],
+        "correct": 1,
+        "explanation": "Slinuté karbidy (WC/TiC/TaC + Co) jsou kompozity práškové metalurgie; vyšší podíl kovového pojiva Co zvyšuje houževnatost na úkor tvrdosti.",
+        "ref": {
+          "file": "ÚMV_11_Kompozitní materiály-1.pdf",
+          "page": 31,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-39",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jaký obsah uhlíku tvoří základní hranici mezi ocelí a litinou v diagramu Fe–Fe₃C?",
+        "options": [
+          "0,765 % C",
+          "2,11 % C (cca 2,1 % C)",
+          "4,3 % C",
+          "6,68 % C"
+        ],
+        "correct": 1,
+        "explanation": "Bod E (2,11–2,14 % C) je maximální rozpustnost uhlíku v austenitu a odděluje oceli (≤ 2,1 % C) od litin (> 2,1 % C).",
+        "ref": {
+          "file": "ÚMV_3_Železné kovy , slitiny Fe+C.pdf",
+          "page": 18,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-40",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Co je PERLIT v rovnovážném diagramu Fe–Fe₃C?",
+        "options": [
+          "Jednofázový tuhý roztok uhlíku v Feγ",
+          "Čistý karbid železa Fe₃C",
+          "Eutektoidní dvoufázová směs feritu a cementitu (0,765 % C, 727 °C)",
+          "Přesycený tuhý roztok vznikající rychlým kalením"
+        ],
+        "correct": 2,
+        "explanation": "Perlit je eutektoidní směs feritu a cementitu vznikající rozpadem austenitu při 727 °C (723 °C) a 0,765 % C.",
+        "ref": {
+          "file": "ÚMV_3_Železné kovy , slitiny Fe+C.pdf",
+          "page": 35,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-41",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která třída ocelí podle značení ČSN zahrnuje vysoce legované korozivzdorné (nerezové) a žáruvzdorné oceli?",
+        "options": [
+          "Třída 11",
+          "Třída 14",
+          "Třída 17",
+          "Třída 19"
+        ],
+        "correct": 2,
+        "explanation": "Třída 17 = vysoce legované korozivzdorné a žáruvzdorné oceli (třída 11 = nelegované konstrukční, 19 = nástrojové).",
+        "ref": {
+          "file": "ÚMV_4_Oceli, třídění, použití.pdf",
+          "page": 15,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-42",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jaký tvar grafitu má TVÁRNÁ litina (EN-GJS) a proč má mnohem lepší houževnatost než šedá litina (EN-GJL)?",
+        "options": [
+          "Lupínkový grafit — ostré hrany snižují vrubový účinek",
+          "Kuličkový grafit — kulovitý tvar minimalizuje koncentraci napětí (vrubový účinek)",
+          "Nemá žádný grafit, obsahuje jen cementit",
+          "Vláknitý skelný grafit"
+        ],
+        "correct": 1,
+        "explanation": "Kuličkový (globulární) grafit v tvárné litině EN-GJS nepůsobí jako ostrý vnitřní vrub na rozdíl od lupínků v šedé litině EN-GJL.",
+        "ref": {
+          "file": "ÚMV_4_Oceli, třídění, použití.pdf",
+          "page": 24,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-43",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jaká tvrdá, ale křehká struktura vzniká při rychlém ochlazení austenitu (kalení oceli) pod kritickou rychlostí?",
+        "options": [
+          "Ferit",
+          "Perlit",
+          "Martenzit",
+          "Ledeburit"
+        ],
+        "correct": 2,
+        "explanation": "Kalení potlačí difuzní rozpad austenitu a bezdifuzní přeměnou vznikne přesycený tuhý roztok uhlíku v Feα — tvrdý a křehký martenzit.",
+        "ref": {
+          "file": "ÚMV_5,6_Tepelné zpracování ocelí, ChTZ, MTZ.pdf",
+          "page": 18,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-44",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Z jakých dvou operací se skládá ZUŠLECHŤOVÁNÍ oceli?",
+        "options": [
+          "Normalizační žíhání + žíhání na měkko",
+          "Kalení + vysoké popouštění",
+          "Cementování + broušení",
+          "Tváření za studena + moření"
+        ],
+        "correct": 1,
+        "explanation": "Zušlechťování = kalení následované vysokým popouštěním, čímž se získá velmi dobrá kombinace pevnosti a houževnatosti.",
+        "ref": {
+          "file": "ÚMV_5,6_Tepelné zpracování ocelí, ChTZ, MTZ.pdf",
+          "page": 25,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-45",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jaký je hlavní cíl chemicko-tepelného zpracování (např. cementování nebo nitridování ozubených kol)?",
+        "options": [
+          "Získat tvrdý otěruvzdorný povrch při zachování houževnatého jádra",
+          "Snížit tvrdost celého dílu na minimum",
+          "Zvýšit elektrickou vodivost oceli",
+          "Rozpustit uhlík ze slitiny"
+        ],
+        "correct": 0,
+        "explanation": "Difuzní sycení povrchu uhlíkem (cementování) nebo dusíkem (nitridování) vytvoří velmi tvrdou povrchovou vrstvu, zatímco jádro zůstane houževnaté.",
+        "ref": {
+          "file": "ÚMV_5,6_Tepelné zpracování ocelí, ChTZ, MTZ.pdf",
+          "page": 32,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-46",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jaký je základní složením daný rozdíl mezi MOSAZÍ a BRONZEM?",
+        "options": [
+          "Mosaz je slitina Cu–Sn, bronz je slitina Cu–Zn",
+          "Mosaz je slitina Cu–Zn, bronz je slitina Cu–Sn (příp. Cu s jinými prvky než Zn)",
+          "Mosaz je slitina Al–Mg, bronz je slitina Fe–C",
+          "Obě jsou čistá měď po různém žíhání"
+        ],
+        "correct": 1,
+        "explanation": "Mosaz = měď + zinek (Cu–Zn); bronz = měď + cín (Cu–Sn) nebo jiné přísady (např. Al, Be, Si bronzy).",
+        "ref": {
+          "file": "ÚMV_7_Neželezné kovy.pdf",
+          "page": 14,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-47",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která veličina v tahovém diagramu σ–ε vyjadřuje TUHOST materiálu v lineárně pružné oblasti?",
+        "options": [
+          "Mez pevnosti R_m",
+          "Tažnost A",
+          "Modul pružnosti v tahu E (Youngův modul)",
+          "Vrubová houževnatost KCV"
+        ],
+        "correct": 2,
+        "explanation": "Tuhost (odpor proti pružné deformaci) udává modul pružnosti E ze směrnice Hookeovy přímky σ = E · ε.",
+        "ref": {
+          "file": "ÚMV_12_Mechanické vlastnosti_Statické zkoušky-1.pdf",
+          "page": 16,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-48",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Co znamená smluvní mez kluzu R_p0,2?",
+        "options": [
+          "Napětí, při kterém dojde k přetržení vzorku za 0,2 sekundy",
+          "Napětí odpovídající 0,2 % trvalé (plastické) deformace",
+          "20 % z meze pevnosti R_m",
+          "Maximální dovolená tvrdost materiálu"
+        ],
+        "correct": 1,
+        "explanation": "U materiálů bez výrazné meze kluzu se stanovuje smluvní mez kluzu R_p0,2 při 0,2 % trvalého prodloužení.",
+        "ref": {
+          "file": "ÚMV_12_Mechanické vlastnosti_Statické zkoušky-1.pdf",
+          "page": 19,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-49",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jakou vlastnost zjišťuje Charpyho rázová zkouška na tělese s V-vrubem?",
+        "options": [
+          "Statický modul pružnosti E",
+          "Tvrdost povrchu v HRC",
+          "Vrubovou houževnatost KCV (odolnost proti křehkému rázovému lomu)",
+          "Teplotu tání slitiny"
+        ],
+        "correct": 2,
+        "explanation": "Charpyho kladivo měří nárazovou práci K a vrubovou houževnatost KCV, resp. citlivost materiálu na vrub a nízkou teplotu.",
+        "ref": {
+          "file": "ÚMV_13_Mechanické vlastnosti_Dynamické zkoušky.pdf",
+          "page": 8,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-50",
+        "type": "mcq",
+        "difficulty": "zkouska",
+        "source": "PDF",
+        "question": "Jak se liší Wöhlerova únavová křivka konstrukčních ocelí od křivky polymerů nebo slitin hliníku?",
+        "options": [
+          "Oceli mají vodorovnou mez únavy (kolem 10⁷ cyklů), zatímco u polymerů a Al slitin křivka trvale klesá",
+          "Polymery mají mnohem vyšší mez únavy než oceli",
+          "Oceli nemají žádnou mez únavy",
+          "Wöhlerova křivka se používá jen pro zkoušky tvrdosti"
+        ],
+        "correct": 0,
+        "explanation": "U ocelí má Wöhlerova křivka asymptotu (mez únavy M při ~10⁷ cyklech), u polymerů a Al slitin se udává jen časová únavová pevnost pro zvolený počet cyklů.",
+        "ref": {
+          "file": "ÚMV_13_Mechanické vlastnosti_Dynamické zkoušky.pdf",
+          "page": 28,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-51",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která metoda měření tvrdosti používá čtyřboký diamantový jehlan s vrcholovým úhlem 136° a je univerzální pro široký rozsah tvrdostí?",
+        "options": [
+          "Brinell (HBW)",
+          "Vickers (HV)",
+          "Rockwell B (HRB)",
+          "Shore A"
+        ],
+        "correct": 1,
+        "explanation": "Vickers (ISO 6507) využívá diamantový čtyřboký jehlan 136°, výsledek nezávisí na zatížení a hodí se pro měkké i extrémně tvrdé materiály.",
+        "ref": {
+          "file": "ÚMV_14_Mechanické vlastnosti_Tvrdost.pdf",
+          "page": 15,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-52",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Která metoda měření tvrdosti odečítá přímo HLOUBKU vtisku bez nutnosti optického měření (rychlá kontrola kalených ocelí)?",
+        "options": [
+          "Rockwell (např. HRC s diamantovým kuželem)",
+          "Brinell (HBW)",
+          "Mohsova vrypová stupnice",
+          "Vickers (HV)"
+        ],
+        "correct": 0,
+        "explanation": "Rockwell (ISO 6508-1) vyhodnocuje rozdíl hloubky vtisku po předběžném a hlavním zatížení přímo na stupnici; HRC (1471 N, diamantový kužel) je standard pro kalené oceli.",
+        "ref": {
+          "file": "ÚMV_14_Mechanické vlastnosti_Tvrdost.pdf",
+          "page": 21,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-53",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Jakou metodou se nejčastěji měří tvrdost pryží (elastomerů) a tvrdších plastů?",
+        "options": [
+          "Brinell HBW (ocelová/karbidová kulička 10 mm)",
+          "Rockwell HRC (1471 N)",
+          "Durometr Shore (Shore A pro měkké pryže, Shore D pro tvrdší plasty)",
+          "Charpyho kladivo"
+        ],
+        "correct": 2,
+        "explanation": "Pro elastomery a plasty se používá durometr Shore (Shore A pro měkké materiály, Shore D pro tvrdší plasty; 15 nepřepočitatelných stupnic).",
+        "ref": {
+          "file": "ÚMV_14_Mechanické vlastnosti_Tvrdost.pdf",
+          "page": 29,
+          "kind": "pdf"
+        }
+      },
+      {
+        "id": "umv-00-q-54",
+        "type": "mcq",
+        "difficulty": "zaklad",
+        "source": "PDF",
+        "question": "Které tvrzení o TVRDOSTI materiálu je pravdivé?",
+        "options": [
+          "Tvrdost je totéž co tuhost (modul pružnosti E)",
+          "Tvrdost je odpor povrchu proti vnikání tělesa či poškrábání a v rámci třídy kovů přibližně koreluje s mezí pevnosti R_m",
+          "Každý tvrdý materiál je automaticky houževnatý",
+          "Tvrdost lze změřit pouze vrypem podle Mohse"
+        ],
+        "correct": 1,
+        "explanation": "Tvrdost nesouvisí přímo s tuhostí ani s křehkostí/houževnatostí, ale u kovů (např. ocelí) dobře koreluje s mezí pevnosti R_m.",
+        "ref": {
+          "file": "ÚMV_14_Mechanické vlastnosti_Tvrdost.pdf",
+          "page": 4,
+          "kind": "pdf"
+        }
+      }
+    ]
+  },
+  {
     "id": "umv-01",
     "num": 1,
     "code": "ÚMV 1",

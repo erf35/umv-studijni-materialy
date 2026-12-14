@@ -1,5 +1,56 @@
 /* Clean, theme-aware inline SVG engineering diagrams for ÚMV 1–14 */
 window.UMV_DIAGRAMS = {
+  materials_overview: {
+    title: "Mapa konstrukčních materiálů a jejich atomových vazeb",
+    caption: "Přehled čtyř hlavních skupin technických materiálů (kovy, keramika a sklo, polymery, kompozity) včetně dominantních vazeb a typických vlastností.",
+    svg: `<svg viewBox="0 0 760 250" role="img" aria-label="Mapa konstrukčních materiálů a atomových vazeb" class="umv-svg">
+      <!-- Root node -->
+      <rect x="230" y="10" width="300" height="36" rx="10" class="svg-card"/>
+      <text x="380" y="33" text-anchor="middle" class="svg-title">KONSTRUKČNÍ MATERIÁLY (ÚMV)</text>
+      <!-- Connectors -->
+      <path d="M380 46 V64 M100 64 H660 M100 64 V80 M286 64 V80 M474 64 V80 M660 64 V80" fill="none" class="svg-edge"/>
+      <!-- 1. Kovy -->
+      <g transform="translate(14,80)">
+        <rect x="0" y="0" width="172" height="156" rx="12" class="svg-card"/>
+        <text x="86" y="24" text-anchor="middle" class="svg-title">1. Kovy a slitiny</text>
+        <text x="86" y="44" text-anchor="middle" class="svg-meta">Kovová vazba (e⁻ plyn)</text>
+        <text x="86" y="68" text-anchor="middle" class="svg-sub">• Železné: oceli, litiny</text>
+        <text x="86" y="86" text-anchor="middle" class="svg-sub">• Neželezné: Al, Cu, Ti, Mg</text>
+        <text x="86" y="108" text-anchor="middle" class="svg-sub">• Mřížky: BCC, FCC, HCP</text>
+        <text x="86" y="132" text-anchor="middle" class="svg-meta">Vodiče · tvárné · pevné</text>
+      </g>
+      <!-- 2. Keramika & Sklo -->
+      <g transform="translate(200,80)">
+        <rect x="0" y="0" width="172" height="156" rx="12" class="svg-card"/>
+        <text x="86" y="24" text-anchor="middle" class="svg-title">2. Keramika a sklo</text>
+        <text x="86" y="44" text-anchor="middle" class="svg-meta">Iontová / kovalentní</text>
+        <text x="86" y="68" text-anchor="middle" class="svg-sub">• Keramika: hrubá/jemná/tech.</text>
+        <text x="86" y="86" text-anchor="middle" class="svg-sub">• Sklo (amorfní): SiO₂, PbO,</text>
+        <text x="86" y="102" text-anchor="middle" class="svg-sub">  borokřemičité, speciální</text>
+        <text x="86" y="132" text-anchor="middle" class="svg-meta">Tvrdé · izolanty · křehké</text>
+      </g>
+      <!-- 3. Polymery & Drevo -->
+      <g transform="translate(388,80)">
+        <rect x="0" y="0" width="172" height="156" rx="12" class="svg-card"/>
+        <text x="86" y="24" text-anchor="middle" class="svg-title">3. Polymery a dřevo</text>
+        <text x="86" y="44" text-anchor="middle" class="svg-meta">Kovalentní + sekundární</text>
+        <text x="86" y="68" text-anchor="middle" class="svg-sub">• Termoplasty (tavitelné)</text>
+        <text x="86" y="86" text-anchor="middle" class="svg-sub">• Termosety (hustá síť)</text>
+        <text x="86" y="104" text-anchor="middle" class="svg-sub">• Elastomery · Dřevo</text>
+        <text x="86" y="132" text-anchor="middle" class="svg-meta">Lehké · tvarovatelné</text>
+      </g>
+      <!-- 4. Kompozity -->
+      <g transform="translate(574,80)">
+        <rect x="0" y="0" width="172" height="156" rx="12" class="svg-card"/>
+        <text x="86" y="24" text-anchor="middle" class="svg-title">4. Kompozity</text>
+        <text x="86" y="44" text-anchor="middle" class="svg-meta">Matrice + výztuž</text>
+        <text x="86" y="68" text-anchor="middle" class="svg-sub">• Vláknové (sklo, C, aramid)</text>
+        <text x="86" y="86" text-anchor="middle" class="svg-sub">• Sendviče (potahy + jádro)</text>
+        <text x="86" y="104" text-anchor="middle" class="svg-sub">• Slinuté karbidy (tř. 18)</text>
+        <text x="86" y="132" text-anchor="middle" class="svg-meta">Špičková R_ms = R_m/ρ</text>
+      </g>
+    </svg>`
+  },
   lattices: {
     title: "Základní krystalové mřížky kovů (K8, K12, H12)",
     caption: "Porovnání kubické prostorově centrované (BCC/K8), plošně centrované (FCC/K12) a hexagonální těsně uspořádané (HCP/H12) mřížky.",

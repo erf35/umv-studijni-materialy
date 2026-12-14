@@ -998,12 +998,13 @@
             <button type="button" class="btn btn-sm" id="examCheckNone">Zrušit výběr</button>
           </div>
           <div class="exam-topic-checks">
-            ${TOPICS.map((t) => `
+            ${TOPICS.filter((t) => !t.excludeFromExam).map((t) => `
               <label class="check-chip">
                 <input type="checkbox" name="topics" value="${escapeHtml(t.id)}" checked>
                 <span><strong>${escapeHtml(t.code)}</strong> – ${escapeHtml(t.shortTitle)}</span>
               </label>`).join("")}
           </div>
+          <p style="font-size:.82rem;color:var(--text-muted);margin:.25rem 0 1rem;">Poznámka: Průřezový balíček „00 – Obecné základy“ je ze simulátoru ostrého testu záměrně vyňat, aby se otázky nemíchaly s okruhy 1–12.</p>
           <h2>2. Parametry testu</h2>
           <div style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-bottom:1.1rem;">
             <label>Počet otázek:
