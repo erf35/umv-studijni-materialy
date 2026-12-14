@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6ede2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#211913" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ÚMV Průvodce">
+  <script>
+    try {
+      const saved = localStorage.getItem("umv-color-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch (_) {}
+  </script>
+  <title>ÚMV – Studijní průvodce, taháky, otázky a kvíz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <button type="button" class="btn btn-ghost menu-toggle" id="menuToggle" aria-label="Otevřít nabídku témat" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <button type="button" class="brand" id="homeBtn">
+      <span class="brand-badge">ÚMV</span>
+      <span class="brand-text">Studijní průvodce</span>
+    </button>
+
+    <div class="search-wrap" id="searchWrap">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input type="search" id="globalSearch" class="search-input" placeholder="Hledat pojem, vzorec, ocel, teplotu…" autocomplete="off" enterkeyhint="search">
+      <button type="button" class="search-clear" id="searchClear" aria-label="Vymazat hledání" hidden>✕</button>
+    </div>
+
+    <div class="topbar-actions">
+      <button type="button" class="btn btn-ghost mobile-search-toggle" id="mobileSearchToggle" aria-label="Hledat" aria-expanded="false" aria-controls="searchWrap">🔍</button>
+      <button type="button" class="btn topbar-desktop-action" id="examModeBtn">🎯 Ostrý test</button>
+      <button type="button" class="btn topbar-desktop-action" id="mistakesModeBtn">🔁 Chyby <span class="badge-count" id="mistakesBadge" hidden>0</span></button>
+      <button type="button" class="btn theme-toggle" id="themeToggle" aria-label="Přepnout světlý/tmavý režim" title="Přepnout světlý / tmavý režim">
+        <span class="icon-moon" aria-hidden="true">🌙</span>
+        <span class="icon-sun" aria-hidden="true">☀️</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Témata ÚMV">
+      <div class="sidebar-mobile-head">
+        <span class="sidebar-mobile-title">Témata ÚMV (1–14)</span>
+        <button type="button" class="btn btn-ghost sidebar-close" id="sidebarClose" aria-label="Zavřít nabídku témat">✕</button>
+      </div>
+      <div class="sidebar-section-title">Přehled</div>
+      <button type="button" class="nav-item" id="navDashboard">
+        <span class="nav-num">🏠</span>
+        <span class="nav-body">
+          <span class="nav-title">Přehled &amp; Pokrok</span>
+          <span class="nav-meta">Všech 12 témat + statistiky</span>
+        </span>
+      </button>
+
+      <div class="sidebar-section-title">Témata přednášek (PDF + PPTX)</div>
+      <nav id="topicNav"></nav>
+    </aside>
+
+    <main class="main" id="mainView" tabindex="-1"></main>
+  </div>
+
+  <nav class="bottom-nav" id="bottomNav" aria-label="Hlavní navigace">
+    <button type="button" class="bottom-nav-btn" data-bnav="dashboard">
+      <span class="bnav-ico" aria-hidden="true">🏠</span>
+      <span class="bnav-lbl">Přehled</span>
+    </button>
+    <button type="button" class="bottom-nav-btn" data-bnav="topics">
+      <span class="bnav-ico" aria-hidden="true">📚</span>
+      <span class="bnav-lbl">Témata</span>
+    </button>
+    <button type="button" class="bottom-nav-btn" data-bnav="exam">
+      <span class="bnav-ico" aria-hidden="true">🎯</span>
+      <span class="bnav-lbl">Test</span>
+    </button>
+    <button type="button" class="bottom-nav-btn" data-bnav="mistakes">
+      <span class="bnav-ico" aria-hidden="true">🔁</span>
+      <span class="bnav-lbl">Chyby</span>
+      <span class="badge-count bnav-badge" id="mistakesBadgeMobile" hidden>0</span>
+    </button>
+  </nav>
+
+  <dialog class="diagram-dialog" id="diagramDialog" aria-label="Zvětšené schéma">
+    <div class="diagram-dialog-head">
+      <strong id="diagramDialogTitle">Schéma</strong>
+      <button type="button" class="btn btn-sm" id="diagramDialogClose" aria-label="Zavřít zvětšené schéma" autofocus>✕ Zavřít</button>
+    </div>
+    <div class="diagram-dialog-body" id="diagramDialogBody"></div>
+    <p class="diagram-dialog-caption" id="diagramDialogCaption"></p>
+  </dialog>
+
+  <script src="diagrams.js"></script>
+  <script src="data/topics.js"></script>
+  <script>window.UMV_REF_BASE = "pdfs/"; window.UMV_HIDE_PPTX_LINK = true;</script>
+  <script src="app.js"></script>
+</body>
+</html>
