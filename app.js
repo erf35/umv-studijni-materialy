@@ -184,6 +184,167 @@
     return s;
   }
 
+  // Abbreviation dictionary for interactive hover/click tooltips
+  const ABBR_DICT = {
+    // Předmět a obecné zkratky
+    "ÚMV": "Úvod do materiálového inženýrství (předmět)",
+    "NKM": "Nekovové konstrukční materiály (polymery, dřevo, keramika, sklo)",
+    "MPa": "Megapascal — jednotka mechanického napětí (1 MPa = 1 N/mm² = 10⁶ Pa)",
+    "GPa": "Gigapascal — jednotka modulu pružnosti (1 GPa = 1000 MPa = 10⁹ Pa)",
+    "SI": "Mezinárodní soustava jednotek (Système International)",
+    // Krystalové mřížky a atom
+    "BCC": "Body-Centred Cubic (K8) — kubická prostorově středěná mřížka (2 atomy/buňku, zaplnění 68 %)",
+    "FCC": "Face-Centred Cubic (K12) — kubická plošně středěná mřížka (4 atomy/buňku, zaplnění 74 %, vysoká tvárnost)",
+    "HCP": "Hexagonal Close-Packed (H12) — šesterečná těsně uspořádaná mřížka (6 atomů/buňku, zaplnění 74 %)",
+    "K8": "Kubická prostorově středěná mřížka (BCC) — koordinační číslo 8",
+    "K12": "Kubická plošně středěná mřížka (FCC) — koordinační číslo 12",
+    "H12": "Šesterečná těsně uspořádaná mřížka (HCP) — koordinační číslo 12",
+    // Tepelné zpracování, oceli, litiny, defektoskopie
+    "TZ": "Tepelné zpracování (žíhání, kalení, popouštění)",
+    "ChTZ": "Chemicko-tepelné zpracování — difuzní sycení povrchu (cementování, nitridování, nitrocementování)",
+    "TMZ": "Termomechanické zpracování — spojení tepelného zpracování s řízenou plastickou deformací",
+    "MTZ": "Mechanicko-tepelné zpracování (zpevňování kombinací deformace a tepelného zpracování)",
+    "NTMZ": "Nízkoteplotní termomechanické zpracování (deformace podchlazeného austenitu před kalením)",
+    "VTMZ": "Vysokoteplotní termomechanické zpracování (deformace stabilního austenitu nad A₃ před kalením)",
+    "ARA": "Anizotermický rozpad austenitu — diagram přeměn při plynulém ochlazování (CCT)",
+    "IRA": "Izotermický rozpad austenitu — diagram přeměn při stálé teplotě (TTT)",
+    "TOO": "Tepelně ovlivněná oblast (zóna vedle svaru se změněnou strukturou)",
+    "TRIP": "Transformation-Induced Plasticity — oceli se zpevněním vyvolaným přeměnou zbytkového austenitu na martenzit",
+    "NDT": "Non-Destructive Testing — nedestruktivní zkoušení / defektoskopie (ultrazvuk, RTG, kapilární aj.)",
+    "SK": "Slinuté karbidy (třída 18) — kompozity práškové metalurgie (≥ 94 % karbidů WC/TiC/TaC + pojivo Co)",
+    "WIDIA": "Wie Diamant — obchodní název prvního slinutého karbidu (Krupp, 1926)",
+    "GJ": "Litinové slitiny v evropském značení ČSN EN 1560 (G = odlitek, J = litina)",
+    "GJL": "Šedá litina s lupínkovým grafitem (EN-GJL) — dobře tlumí vibrace, křehká v tahu",
+    "GJS": "Tvárná litina s kuličkovým (sféroidálním) grafitem (EN-GJS) — vysoká pevnost i houževnatost",
+    "GJM": "Temperovaná litina s vločkovým grafitem (EN-GJM)",
+    "GJV": "Litina s červíkovitým (vermikulárním) grafitem (EN-GJV)",
+    "GJN": "Bílá (otěruvzdorná) litina bez grafitu — uhlík vázán jako cementit (EN-GJN)",
+    "PSK": "Eutektoidní přímka A₁ (727 °C) v diagramu Fe–Fe₃C — rozpad austenitu na perlit",
+    "ECF": "Eutektická přímka (1147 °C) v diagramu Fe–Fe₃C — tuhnutí taveniny litin na ledeburit",
+    // Sklo, dřevo, záření
+    "UV": "Ultrafialové záření (výborně ho propouštějí čistá křemičitá skla ze SiO₂)",
+    "RTG": "Rentgenové záření (pohlcují ho olovnatokřemičitá / křišťálová skla s 18–35 % PbO)",
+    "EM": "Elektromagnetické záření",
+    "OSB": "Oriented Strand Board — velkoplošná konstrukční deska z orientovaných velkých dřevěných třísek",
+    "PVB": "Polyvinylbutyral — houževnatá průhledná polymerní fólie v lepeném bezpečnostním skle",
+    // Polymery a kompozity
+    "PE": "Polyetylen — nejběžnější standardní semikrystalický termoplast",
+    "HDPE": "High-Density Polyethylene (PE-HD) — vysokohustotní lineární polyetylen (4–10 krátkých větví / 1000 C)",
+    "LDPE": "Low-Density Polyethylene (PE-LD) — nízkohustotní polyetylen s dlouhými rozvětvenými řetězci",
+    "LLDPE": "Linear Low-Density Polyethylene (PE-LLD) — lineární nízkohustotní PE (10–35 krátkých větví / 1000 C)",
+    "PP": "Polypropylen — lehký standardní semikrystalický termoplast",
+    "PS": "Polystyren — čistě amorfní, průhledný a křehký standardní termoplast (jen T_g ≈ 100 °C)",
+    "HIPS": "High-Impact Polystyrene — houževnatý (kaučukem modifikovaný) polystyren",
+    "PVC": "Polyvinylchlorid — standardní amorfní termoplast (neměkčený tvrdý / měkčený)",
+    "PA": "Polyamid (např. PA 6, PA 6.6) — konstrukční semikrystalický termoplast (silon, nylon)",
+    "PC": "Polykarbonát — houževnatý průhledný amorfní konstrukční termoplast",
+    "PMMA": "Polymethylmethakrylát (plexisklo) — průhledný amorfní konstrukční termoplast",
+    "POM": "Polyoxymethylen (polyacetal) — tuhý semikrystalický konstrukční plast s nízkým třením",
+    "PET": "Polyetylentereftalát — polyester pro láhve, vlákna i konstrukční díly",
+    "PETP": "Polyetylentereftalát (starší označení PET)",
+    "PBT": "Polybutylentereftalát — semikrystalický konstrukční polyester (elektrotechnika, automotive)",
+    "ABS": "Akrylonitril-butadien-styren — houževnatý amorfní konstrukční kopolymer",
+    "SAN": "Styren-akrylonitril — průhledný chemicky odolnější kopolymer",
+    "ASA": "Akrylonitril-styren-akrylát — plast odolný UV záření a povětrnosti",
+    "PU": "Polyuretan — polymer vyráběný jako pěna, elastomer i reaktoplast",
+    "PUR": "Polyuretan (běžné označení pro pěnová jádra sendvičů, těsnění a nátěry)",
+    "TPU": "Termoplastický polyuretan — elastický, teplem zpracovatelný kopolymer",
+    "TPE": "Termoplastický elastomer — kombinuje pružnost pryže a zpracovatelnost termoplastu",
+    "SMA": "Styren-maleinanhydrid — tepelně odolnější styrenový kopolymer",
+    "PPO": "Polyfenylenoxid — amorfní technický termoplast (často v blendu PPO/PA)",
+    "PPE": "Polyfenylenether — synonymum pro PPO",
+    "PEEK": "Polyetheretherketon — špičkový vysokoteplotní semikrystalický termoplast (>140 °C)",
+    "PAEK": "Polyaryletherketony — rodina vysokoteplotních termoplastů (patří sem PEEK)",
+    "PPS": "Polyfenylensulfid — vysokoteplotní semikrystalický chemicky odolný plast (>140 °C)",
+    "LCP": "Liquid Crystal Polymer — kapalně krystalický polymer s tuhou prutovitou strukturou",
+    "PI": "Polyimid — extrémně tepelně odolný speciální polymer",
+    "PAI": "Polyamidimid — vysokoteplotní a otěruvzdorný speciální termoplast",
+    "PSU": "Polysulfon — průhledný vysokoteplotní amorfní termoplast (>140 °C)",
+    "PES": "Polyethersulfon — vysokoteplotní amorfní termoplast (>140 °C)",
+    "PEI": "Polyetherimid — vysokoteplotní amorfní termoplast s vysokou pevností",
+    "PAR": "Polyarylát — průhledný tepelně odolný aromatický polyester",
+    "PLA": "Polylactic Acid (kyselina polymléčná) — průhledný biopolymer s vlastnostmi mezi PS a PET",
+    "PTFE": "Polytetrafluorethylen (teflon) — chemicky netečný fluoropolymer s extrémně nízkým třením",
+    "ICP": "Inherently Conductive Polymers — vnitřně (elektricky a tepelně) vodivé dopované polymery",
+    "EOP": "Electro-Optic Polymers — elektrooptické polymery (základ organických LED diod)",
+    "LED": "Light-Emitting Diode — světlo emitující dioda",
+    "DSC": "Differential Scanning Calorimetry — diferenční skenovací kalorimetrie (určení T_g, T_c, T_m)",
+    "MW": "Molecular Weight — molekulová hmotnost polymeru (ovlivňuje vlastnosti i viskozitu taveniny)",
+    "GF": "Glass Fiber — vyztužení skelnými vlákny (např. GF30 = 30 % skelných vláken)",
+    // Normy a organizace
+    "ČSN": "Česká technická norma (od 31. 12. 1999 dobrovolná dle zákona č. 22/1997 Sb.)",
+    "ČSNI": "Český normalizační institut (zřízen 1. 1. 1993 z pověření MPO ČR)",
+    "ISO": "International Organization for Standardization — Mezinárodní organizace pro normalizaci",
+    "EN": "Evropská norma (přejímaná jako ČSN EN)",
+    "IEC": "International Electrotechnical Commission — Mezinárodní elektrotechnická komise",
+    "CEN": "Evropský výbor pro normalizaci (Comité Européen de Normalisation)",
+    "ETSI": "Evropský ústav pro telekomunikační normy",
+    "ITU": "Mezinárodní telekomunikační unie",
+    "WSSN": "World Standards Services Network — světová síť normalizačních služeb",
+    "COPANT": "Panamerická normalizační komise",
+    "DIN": "Deutsches Institut für Normung — německé technické normy",
+    "ANSI": "American National Standards Institute — americké národní normy",
+    "ASTM": "American Society for Testing and Materials — americké zkušební a materiálové normy",
+    "BSI": "British Standards Institution — britské technické normy",
+    "ICS": "International Classification for Standards — mezinárodní třídění norem (obory 01–99)",
+    "MPO": "Ministerstvo průmyslu a obchodu ČR",
+    // Mechanické zkoušky a tvrdost
+    "HB": "Tvrdost podle Brinella (obecné starší značení)",
+    "HBW": "Tvrdost podle Brinella měřená kuličkou ze slinutého karbidu wolframu (W)",
+    "HBS": "Tvrdost podle Brinella měřená kalenou ocelovou kuličkou (S — starší norma)",
+    "HV": "Tvrdost podle Vickerse — čtyřboký diamantový jehlan s vrcholovým úhlem 136°",
+    "HK": "Tvrdost podle Knoopa — protáhlý diamantový jehlan pro mikrotvrdost a tenké vrstvy",
+    "HR": "Tvrdost podle Rockwella — hloubková metoda bez optického měření",
+    "HRA": "Rockwell stupnice A — diamantový kužel, zatížení 60 kp (588 N), velmi tvrdé materiály a SK",
+    "HRB": "Rockwell stupnice B — kulička 1,588 mm, zatížení 100 kp (980 N), měkké oceli a neželezné kovy",
+    "HRC": "Rockwell stupnice C — diamantový kužel, zatížení 150 kp (1471 N), kalené oceli (20–67 HRC)",
+    "HRN": "Super Rockwell (stupnice N) — diamantový kužel, nízká zatížení 15/30/45 kp pro tenké vrstvy",
+    "HRT": "Super Rockwell (stupnice T) — kulička, nízká zatížení 15/30/45 kp pro tenké měkké plechy",
+    "HSH": "Shoreho odrazová tvrdost (skleroskop) — výška odrazu tělíska spuštěného z 254 mm (140 dílků)",
+    "IRHD": "International Rubber Hardness Degrees — mezinárodní stupnice tvrdosti pryží (0–100)",
+    "KC": "Rázová houževnatost tělesa bez vrubu (K / (h·b))",
+    "KCV": "Vrubová houževnatost na tělese s V-vrubem (KV / (h·b_H))",
+    "KCU": "Vrubová houževnatost na tělese s U-vrubem (KU / (h·b_H))",
+    "KV": "Nárazová práce spotřebovaná na Charpyho tělese s V-vrubem [J]",
+    "KU": "Nárazová práce spotřebovaná na Charpyho tělese s U-vrubem [J]",
+    // Konstrukce a výroba
+    "CAD": "Computer-Aided Design — počítačem podporované konstruování",
+    "CAE": "Computer-Aided Engineering — počítačové inženýrské simulace a analýzy",
+    "FEM": "Finite Element Method — metoda konečných prvků (MKP)",
+    "MKP": "Metoda konečných prvků (FEM) — numerická pevnostní/tepelná analýza",
+    "EDM": "Electrical Discharge Machining — elektroerozivní obrábění",
+    "TWI": "Index otěruvzdornosti (Taber Wear Index)"
+  };
+
+  const ABBR_RE = new RegExp(
+    "(?<![A-Za-zÁČĎÉĚÍŇÓŘŠŤÚŮÝŽáčďéěíňóřšťúůýž0-9_])(" +
+      Object.keys(ABBR_DICT)
+        .sort((a, b) => b.length - a.length)
+        .map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+        .join("|") +
+    ")(?![A-Za-zÁČĎÉĚÍŇÓŘŠŤÚŮÝŽáčďéěíňóřšťúůýž0-9_])",
+    "g"
+  );
+
+  function annotateAbbreviations(html) {
+    // Only annotate plain text nodes outside HTML tags and skip inside <code>/<abbr>
+    const parts = html.split(/(<[^>]+>)/g);
+    let skipDepth = 0;
+    for (let i = 0; i < parts.length; i++) {
+      const part = parts[i];
+      if (!part) continue;
+      if (part.startsWith("<")) {
+        if (/^<(code|abbr)\b/i.test(part)) skipDepth++;
+        else if (/^<\/(code|abbr)\s*>/i.test(part)) skipDepth = Math.max(0, skipDepth - 1);
+      } else if (skipDepth === 0) {
+        parts[i] = part.replace(ABBR_RE, (m) =>
+          `<abbr class="abbr-tip" data-abbr="${escapeHtml(m)}" tabindex="0">${m}</abbr>`
+        );
+      }
+    }
+    return parts.join("");
+  }
+
   function renderRich(text) {
     // Extract $...$ inline math first so underscores/operators don't collide with markdown
     const mathTokens = [];
@@ -196,6 +357,7 @@
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
       .replace(/`([^`]+)`/g, (_, code) => `<code>${formatPlainMathTokens(code)}</code>`);
     html = formatPlainMathTokens(html);
+    html = annotateAbbreviations(html);
     return html.replace(/\uE100(\d+)\uE101/g, (_, idx) => mathTokens[Number(idx)]);
   }
 
@@ -1747,9 +1909,118 @@
     }, { passive: true });
   }
 
+  // Interactive floating tooltip for abbreviations (hover + click/tap + keyboard)
+  function initAbbrTooltips() {
+    let tip = document.getElementById("abbrTooltip");
+    if (!tip) {
+      tip = document.createElement("div");
+      tip.id = "abbrTooltip";
+      tip.className = "abbr-tooltip";
+      tip.setAttribute("role", "tooltip");
+      tip.hidden = true;
+      document.body.appendChild(tip);
+    }
+
+    let activeEl = null;
+    let pinned = false;
+
+    function positionTooltip(target) {
+      const rect = target.getBoundingClientRect();
+      tip.hidden = false;
+      tip.style.left = "0px";
+      tip.style.top = "0px";
+      const tw = tip.offsetWidth;
+      const th = tip.offsetHeight;
+      const margin = 10;
+      let left = rect.left + rect.width / 2 - tw / 2;
+      left = Math.max(margin, Math.min(left, window.innerWidth - tw - margin));
+      let top = rect.top - th - 8;
+      if (top < margin) {
+        top = rect.bottom + 8;
+      }
+      if (top + th > window.innerHeight - margin) {
+        top = Math.max(margin, window.innerHeight - th - margin);
+      }
+      tip.style.left = `${Math.round(left)}px`;
+      tip.style.top = `${Math.round(top)}px`;
+    }
+
+    function showTooltip(el, isPinned) {
+      const key = el.dataset.abbr;
+      const desc = ABBR_DICT[key];
+      if (!desc) return;
+      if (activeEl && activeEl !== el) activeEl.classList.remove("abbr-active");
+      activeEl = el;
+      pinned = isPinned;
+      el.classList.add("abbr-active");
+      tip.innerHTML = `<span class="abbr-tooltip-key">${escapeHtml(key)}</span><span class="abbr-tooltip-desc">${escapeHtml(desc)}</span>`;
+      positionTooltip(el);
+    }
+
+    function hideTooltip() {
+      if (activeEl) activeEl.classList.remove("abbr-active");
+      activeEl = null;
+      pinned = false;
+      tip.hidden = true;
+    }
+
+    // Hover (desktop mouse / pen)
+    document.addEventListener("pointerover", (e) => {
+      if (e.pointerType === "touch") return;
+      const el = e.target.closest(".abbr-tip");
+      if (!el || pinned) return;
+      showTooltip(el, false);
+    });
+
+    document.addEventListener("pointerout", (e) => {
+      if (e.pointerType === "touch" || pinned) return;
+      const el = e.target.closest(".abbr-tip");
+      if (!el) return;
+      if (!e.relatedTarget || !el.contains(e.relatedTarget)) {
+        hideTooltip();
+      }
+    });
+
+    // Click / tap (toggle pinned tooltip without triggering parent button/summary)
+    document.addEventListener("click", (e) => {
+      const el = e.target.closest(".abbr-tip");
+      if (el) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (pinned && activeEl === el) hideTooltip();
+        else showTooltip(el, true);
+        return;
+      }
+      if (!e.target.closest("#abbrTooltip") && !tip.hidden) {
+        hideTooltip();
+      }
+    }, true);
+
+    // Keyboard accessibility
+    document.addEventListener("focusin", (e) => {
+      const el = e.target.closest(".abbr-tip");
+      if (el) showTooltip(el, false);
+    });
+    document.addEventListener("focusout", (e) => {
+      if (!pinned && e.target.closest(".abbr-tip")) hideTooltip();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !tip.hidden) hideTooltip();
+      if ((e.key === "Enter" || e.key === " ") && e.target.closest(".abbr-tip")) {
+        e.preventDefault();
+        const el = e.target.closest(".abbr-tip");
+        if (pinned && activeEl === el) hideTooltip();
+        else showTooltip(el, true);
+      }
+    });
+    window.addEventListener("scroll", () => { if (!tip.hidden) hideTooltip(); }, { passive: true });
+    window.addEventListener("resize", () => { if (activeEl && !tip.hidden) positionTooltip(activeEl); }, { passive: true });
+  }
+
   // Boot
   applyFontSize(state.fontSize);
   initTheme();
+  initAbbrTooltips();
   updateMistakesBadge();
   renderSidebar();
   wireEvents();
