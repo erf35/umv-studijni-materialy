@@ -773,8 +773,8 @@ button, [role="tab"], summary, .nav-item, .topic-tile, .check-chip {
 
 .formula-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
-  gap: 0.85rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 0.9rem;
 }
 
 .kv-item {
@@ -851,6 +851,48 @@ button, [role="tab"], summary, .nav-item, .topic-tile, .check-chip {
   font-size: 0.83rem;
   line-height: 1.5;
   color: var(--text-muted);
+}
+
+.formula-symbols {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.5rem 0.65rem;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--surface) 75%, transparent);
+  border: 1px dashed color-mix(in srgb, var(--border) 90%, transparent);
+}
+
+.formula-sym-row {
+  display: grid;
+  grid-template-columns: minmax(3.4rem, auto) 1fr;
+  align-items: baseline;
+  gap: 0.55rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.formula-sym-badge {
+  font-family: "Cambria Math", "STIX Two Math", ui-monospace, Consolas, monospace;
+  font-weight: 700;
+  color: var(--accent-text);
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border));
+  border-radius: 6px;
+  padding: 0.05rem 0.4rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.formula-sym-meaning {
+  color: var(--text);
+}
+
+.formula-sym-unit {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
 }
 
 /* Stacked textbook fractions & math operators */

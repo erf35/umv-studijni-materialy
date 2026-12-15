@@ -649,7 +649,7 @@
 
       ${(cs.formulas && cs.formulas.length) ? `
       <article class="card">
-        <h2>🧮 Důležité vzorce &amp; vztahy</h2>
+        <h2>🧮 Důležité vzorce &amp; význam písmen</h2>
         <div class="formula-grid">
           ${cs.formulas.map((f) => `
             <div class="formula-box">
@@ -658,6 +658,14 @@
                 ${f.units && f.units !== "—" ? `<span class="formula-unit">${renderRich(f.units)}</span>` : ""}
               </div>
               <div class="formula-expr">${renderFormula(f.formula)}</div>
+              ${(f.symbols && f.symbols.length) ? `
+                <div class="formula-symbols" aria-label="Význam písmen a veličin">
+                  ${f.symbols.map((sym) => `
+                    <div class="formula-sym-row">
+                      <span class="formula-sym-badge">${renderRich(sym.sym)}</span>
+                      <span class="formula-sym-meaning">${renderRich(sym.meaning)}${sym.unit && sym.unit !== "—" ? ` <span class="formula-sym-unit">[${escapeHtml(sym.unit)}]</span>` : ""}</span>
+                    </div>`).join("")}
+                </div>` : ""}
               ${f.note ? `<div class="formula-note">${renderRich(f.note)}</div>` : ""}
             </div>`).join("")}
         </div>

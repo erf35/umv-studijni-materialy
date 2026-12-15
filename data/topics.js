@@ -401,28 +401,305 @@ window.UMV_TOPICS = [
       ],
       "formulas": [
         {
+          "name": "Normálové (tahové) napětí",
+          "formula": "σ = F / S₀",
+          "units": "MPa (N/mm²)",
+          "note": "Základní definice smluvního napětí v průřezu součásti (1 MPa = 1 N/mm² = 10⁶ Pa).",
+          "symbols": [
+            {
+              "sym": "σ",
+              "meaning": "normálové (tahové/tlakové) smluvní napětí",
+              "unit": "MPa"
+            },
+            {
+              "sym": "F",
+              "meaning": "působící osová síla",
+              "unit": "N"
+            },
+            {
+              "sym": "S₀",
+              "meaning": "počáteční (původní) obsah průřezu zkušební tyče",
+              "unit": "mm²"
+            }
+          ]
+        },
+        {
+          "name": "Poměrné prodloužení (deformace)",
+          "formula": "ε = ΔL / L₀ = (L − L₀) / L₀",
+          "units": "bezrozměrné [-] nebo %",
+          "note": "Vyjadřuje relativní změnu délky nezávislou na celkové délce dílu.",
+          "symbols": [
+            {
+              "sym": "ε",
+              "meaning": "poměrné (relativní) prodloužení",
+              "unit": "[-] nebo %"
+            },
+            {
+              "sym": "ΔL",
+              "meaning": "absolutní prodloužení (L − L₀)",
+              "unit": "mm"
+            },
+            {
+              "sym": "L₀",
+              "meaning": "počáteční měřená délka vzorku",
+              "unit": "mm"
+            },
+            {
+              "sym": "L",
+              "meaning": "okamžitá délka vzorku při zatížení",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
           "name": "Hookeův zákon (lineární pružnost)",
           "formula": "σ = E · ε",
           "units": "MPa",
-          "note": "E = modul pružnosti v tahu (míra tuhosti)"
+          "note": "Platí jen v pružné oblasti do meze úměrnosti; větší E = tužší materiál.",
+          "symbols": [
+            {
+              "sym": "σ",
+              "meaning": "normálové napětí",
+              "unit": "MPa"
+            },
+            {
+              "sym": "E",
+              "meaning": "modul pružnosti v tahu (Youngův modul – míra tuhosti)",
+              "unit": "MPa, GPa"
+            },
+            {
+              "sym": "ε",
+              "meaning": "poměrné pružné prodloužení",
+              "unit": "[-]"
+            }
+          ]
         },
         {
           "name": "Mez pevnosti v tahu",
-          "formula": "R_m = F_m / S_0",
+          "formula": "R_m = F_m / S₀",
           "units": "MPa (N/mm²)",
-          "note": "Maximální síla vztažená k počátečnímu průřezu"
+          "note": "Maximální smluvní napětí, které materiál vydrží před zúžením a přetržením.",
+          "symbols": [
+            {
+              "sym": "R_m",
+              "meaning": "mez pevnosti v tahu (vrchol křivky σ–ε)",
+              "unit": "MPa"
+            },
+            {
+              "sym": "F_m",
+              "meaning": "maximální dosažená tahová síla během zkoušky",
+              "unit": "N"
+            },
+            {
+              "sym": "S₀",
+              "meaning": "počáteční průřez zkušební tyče",
+              "unit": "mm²"
+            }
+          ]
         },
         {
-          "name": "Specifická pevnost",
+          "name": "Dovolené napětí (dimenzování)",
+          "formula": "σ_D = R_e / k",
+          "units": "MPa",
+          "note": "Bezpečnostní podmínka pro návrh součástí (u křehkých materiálů se bere R_m místo R_e).",
+          "symbols": [
+            {
+              "sym": "σ_D",
+              "meaning": "dovolené (maximálně přípustné) provozní napětí",
+              "unit": "MPa"
+            },
+            {
+              "sym": "R_e",
+              "meaning": "mez kluzu (příp. smluvní R_p0,2 při 0,2 % trvalé deformace)",
+              "unit": "MPa"
+            },
+            {
+              "sym": "k",
+              "meaning": "součinitel bezpečnosti (běžně 1,5 až 5)",
+              "unit": "[-]"
+            }
+          ]
+        },
+        {
+          "name": "Tažnost a kontrakce (míry tvárnosti)",
+          "formula": "A = ((L_u − L₀) / L₀) · 100 %;  Z = ((S₀ − S_u) / S₀) · 100 %",
+          "units": "%",
+          "note": "Čím vyšší A a Z, tím je materiál tvárnější (plastičtější před lomem).",
+          "symbols": [
+            {
+              "sym": "A",
+              "meaning": "tažnost – trvalé poměrné prodloužení po přetržení",
+              "unit": "%"
+            },
+            {
+              "sym": "Z",
+              "meaning": "kontrakce – trvalé poměrné zúžení průřezu v místě lomu",
+              "unit": "%"
+            },
+            {
+              "sym": "L₀, L_u",
+              "meaning": "počáteční délka a délka po přetržení (ultimate)",
+              "unit": "mm"
+            },
+            {
+              "sym": "S₀, S_u",
+              "meaning": "počáteční průřez a nejmenší průřez v místě lomu",
+              "unit": "mm²"
+            }
+          ]
+        },
+        {
+          "name": "Specifická pevnost (poměr pevnost / hmotnost)",
           "formula": "R_ms = R_m / ρ",
-          "units": "kNm/kg (m)",
-          "note": "Klíčová výhoda kompozitů a lehkých slitin"
+          "units": "kN·m/kg",
+          "note": "Klíčová výhoda vláknových kompozitů a lehkých slitin (Al, Ti, Mg) oproti oceli.",
+          "symbols": [
+            {
+              "sym": "R_ms",
+              "meaning": "specifická (měrná) pevnost materiálu",
+              "unit": "kN·m/kg"
+            },
+            {
+              "sym": "R_m",
+              "meaning": "mez pevnosti v tahu",
+              "unit": "MPa"
+            },
+            {
+              "sym": "ρ",
+              "meaning": "hustota (měrná hmotnost) materiálu",
+              "unit": "kg/m³ nebo g/cm³"
+            }
+          ]
         },
         {
-          "name": "Nárazová práce (Charpy)",
+          "name": "Nárazová práce (Charpyho kladivo)",
           "formula": "K = m · g · (h₁ − h₂)",
           "units": "J",
-          "note": "Rozdíl potenciální energie kladiva před a po nárazu"
+          "note": "Rozdíl potenciální energie kladiva před nárazem a po přeražení vzorku (KV pro V-vrub, KU pro U-vrub).",
+          "symbols": [
+            {
+              "sym": "K",
+              "meaning": "spotřebovaná nárazová práce (KV / KU)",
+              "unit": "J"
+            },
+            {
+              "sym": "m",
+              "meaning": "hmotnost beranu (kyvadla) kladiva",
+              "unit": "kg"
+            },
+            {
+              "sym": "g",
+              "meaning": "tíhové zrychlení (~9,81 m/s²)",
+              "unit": "m/s²"
+            },
+            {
+              "sym": "h₁, h₂",
+              "meaning": "výška kladiva před spuštěním (h₁) a po přeražení vzorku (h₂)",
+              "unit": "m"
+            }
+          ]
+        },
+        {
+          "name": "Vrubová houževnatost",
+          "formula": "KCV = KV / (h · b_H)",
+          "units": "J/cm²",
+          "note": "Hodnotí odolnost materiálu proti křehkému lomu při nárazu a vrubu (bez vrubu platí KC = K / (h·b)).",
+          "symbols": [
+            {
+              "sym": "KCV",
+              "meaning": "vrubová houževnatost (V = V-vrub, analogicky KCU pro U-vrub)",
+              "unit": "J/cm²"
+            },
+            {
+              "sym": "KV",
+              "meaning": "nárazová práce naměřená na tělese s V-vrubem",
+              "unit": "J"
+            },
+            {
+              "sym": "h",
+              "meaning": "tloušťka zkušebního tělesa (standardně 10 mm)",
+              "unit": "cm / mm"
+            },
+            {
+              "sym": "b_H",
+              "meaning": "zbytková šířka průřezu pod vrubem (u V-vrubu 2 mm je b_H = 8 mm)",
+              "unit": "cm / mm"
+            }
+          ]
+        },
+        {
+          "name": "Tvrdost dle Vickerse (univerzální metoda)",
+          "formula": "HV ≈ 0,1891 · F / d²",
+          "units": "HV",
+          "note": "Čtyřboký diamantový jehlan s vrcholovým úhlem 136°; hodnota HV nezávisí na velikosti zatížení F.",
+          "symbols": [
+            {
+              "sym": "HV",
+              "meaning": "tvrdost podle Vickerse",
+              "unit": "HV"
+            },
+            {
+              "sym": "F",
+              "meaning": "zkušební zatížení vtlačující indentor",
+              "unit": "N"
+            },
+            {
+              "sym": "d",
+              "meaning": "aritmetický průměr obou úhlopříček vtisku d = (d₁ + d₂)/2",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "name": "Tvrdost dle Rockwella (hloubková metoda)",
+          "formula": "HR = N − (d / s)",
+          "units": "bezrozměrné (HRC, HRB, HRA)",
+          "note": "Rychlá metoda bez optického měření — odečítá přímo trvalou hloubku vtisku.",
+          "symbols": [
+            {
+              "sym": "HR",
+              "meaning": "tvrdost podle Rockwella (HRC diamantový kužel, HRB kulička)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "N",
+              "meaning": "konstanta stupnice: N = 100 pro HRA/HRC, N = 130 pro HRB",
+              "unit": "[-]"
+            },
+            {
+              "sym": "d",
+              "meaning": "trvalý přírůstek hloubky vtisku po odlehčení hlavního zatížení",
+              "unit": "mm"
+            },
+            {
+              "sym": "s",
+              "meaning": "hodnota jednoho dílku stupnice (s = 0,002 mm)",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "name": "Redukovaný Gibbsův zákon fází (p = konst.)",
+          "formula": "V = n − r + 1",
+          "units": "bezrozměrné [-]",
+          "note": "Určuje počet nezávislých proměnných (stupňů volnosti) ve fázovém diagramu slitin při stálém tlaku.",
+          "symbols": [
+            {
+              "sym": "V",
+              "meaning": "počet stupňů volnosti (kolik proměnných T, c lze měnit bez zániku fáze)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "n",
+              "meaning": "počet chemických složek soustavy (např. pro Fe–C je n = 2)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "r",
+              "meaning": "počet koexistujících fází v rovnováze (např. tavenina + krystal → r = 2)",
+              "unit": "[-]"
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -2365,28 +2642,106 @@ window.UMV_TOPICS = [
       ],
       "formulas": [
         {
-          "name": "Efektivní počet atomů v buňce",
+          "name": "Efektivní počet atomů v elementární buňce",
           "formula": "N = N_roh/8 + N_stěna/2 + N_střed",
           "units": "bezrozměrné",
-          "note": "P = 1, C = 2, I (BCC) = 2, F (FCC) = 4"
+          "note": "Rohový atom je sdílen 8 buňkami, stěnový 2 buňkami a středový patří celý 1 buňce (P = 1, C = 2, BCC = 2, FCC = 4).",
+          "symbols": [
+            {
+              "sym": "N",
+              "meaning": "efektivní počet celých atomů připadajících na 1 buňku",
+              "unit": "[-]"
+            },
+            {
+              "sym": "N_roh",
+              "meaning": "počet atomů v rozích buňky (u krychle 8 → podíl 8/8 = 1)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "N_stěna",
+              "meaning": "počet atomů ve středech stěn (FCC má 6 → podíl 6/2 = 3)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "N_střed",
+              "meaning": "počet atomů zcela uvnitř buňky (BCC má 1)",
+              "unit": "[-]"
+            }
+          ]
         },
         {
           "name": "Mřížkový parametr BCC (K8)",
           "formula": "a = 4R / √3",
           "units": "nm (m)",
-          "note": "Dotyk atomů po tělesové úhlopříčce a√3 = 4R"
+          "note": "Atomy se dotýkají podél tělesové úhlopříčky krychle (a·√3 = 4R); prostorové zaplnění je 68 %.",
+          "symbols": [
+            {
+              "sym": "a",
+              "meaning": "mřížkový parametr (délka hrany elementární krychle)",
+              "unit": "nm"
+            },
+            {
+              "sym": "R",
+              "meaning": "atomový poloměr uvažovaného kovu",
+              "unit": "nm"
+            }
+          ]
         },
         {
           "name": "Mřížkový parametr FCC (K12)",
           "formula": "a = 4R / √2 = 2√2 · R",
           "units": "nm (m)",
-          "note": "Dotyk atomů po stěnové úhlopříčce a√2 = 4R"
+          "note": "Atomy se dotýkají podél stěnové úhlopříčky krychle (a·√2 = 4R); maximální zaplnění 74 %.",
+          "symbols": [
+            {
+              "sym": "a",
+              "meaning": "mřížkový parametr (délka hrany elementární krychle)",
+              "unit": "nm"
+            },
+            {
+              "sym": "R",
+              "meaning": "atomový poloměr uvažovaného kovu",
+              "unit": "nm"
+            }
+          ]
         },
         {
-          "name": "Relativní atomová hmotnost",
-          "formula": "A_r = m_a / m_u",
+          "name": "Relativní atomová hmotnost a zápis nuklidu",
+          "formula": "A_r = m_a / m_u;  ᴬ_Z X",
           "units": "bezrozměrné",
-          "note": "m_u = 1/12 klidové hmotnosti atomu ¹²_6 C"
+          "note": "Z určuje chemický prvek (počet protonů), A součet protonů a neutronů.",
+          "symbols": [
+            {
+              "sym": "A_r",
+              "meaning": "relativní atomová hmotnost prvku",
+              "unit": "[-]"
+            },
+            {
+              "sym": "m_a",
+              "meaning": "skutečná hmotnost jednoho atomu",
+              "unit": "kg"
+            },
+            {
+              "sym": "m_u",
+              "meaning": "atomová hmotnostní konstanta (1/12 hmotnosti atomu ¹²C)",
+              "unit": "kg"
+            },
+            {
+              "sym": "Z",
+              "meaning": "protonové číslo (počet protonů v jádru = počet e⁻ v obalu)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "A",
+              "meaning": "nukleonové číslo (součet protonů a neutronů v jádru)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "X",
+              "meaning": "chemická značka prvku",
+              "unit": "—"
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -3417,19 +3772,70 @@ window.UMV_TOPICS = [
           "name": "Gibbsův zákon fází (obecný)",
           "formula": "V = n − r + 2",
           "units": "bezrozměrné",
-          "note": "V = stupně volnosti, n = složky, r = fáze (proměnné T, p)"
+          "note": "Číslo +2 reprezentuje dvě vnější stavové veličiny: teplotu T a tlak p.",
+          "symbols": [
+            {
+              "sym": "V",
+              "meaning": "počet stupňů volnosti (volně měnitelné parametry bez změny počtu fází)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "n",
+              "meaning": "počet chemických složek soustavy",
+              "unit": "[-]"
+            },
+            {
+              "sym": "r",
+              "meaning": "počet fází v rovnováze",
+              "unit": "[-]"
+            }
+          ]
         },
         {
           "name": "Redukovaný Gibbsův zákon (p = konst.)",
           "formula": "V = n − r + 1",
           "units": "bezrozměrné",
-          "note": "Standardní tvar pro kovové fázové diagramy"
+          "note": "Standardní tvar pro kovové fázové diagramy při atmosférickém tlaku; při V = 0 probíhá izotermní (nonvariantní) přeměna.",
+          "symbols": [
+            {
+              "sym": "V",
+              "meaning": "počet stupňů volnosti při stálém tlaku (V = 0 → teplota stojí)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "n",
+              "meaning": "počet složek (pro binární slitinu n = 2)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "r",
+              "meaning": "počet fází v rovnováze (u eutektika r = 3 → V = 0)",
+              "unit": "[-]"
+            }
+          ]
         },
         {
           "name": "1. Fickův zákon difuze",
           "formula": "J_x = −D · (∂C / ∂x)",
-          "units": "J_x [atomů/(m²·s)], D [m²/s]",
-          "note": "Difuzní tok je úměrný koncentračnímu gradientu"
+          "units": "atomů/(m²·s)",
+          "note": "Znaménko minus znamená, že atomy difundují z míst s vyšší koncentrací do míst s nižší koncentrací.",
+          "symbols": [
+            {
+              "sym": "J_x",
+              "meaning": "difuzní tok (počet atomů prošlých jednotkou plochy za sekundu ve směru x)",
+              "unit": "m⁻²·s⁻¹"
+            },
+            {
+              "sym": "D",
+              "meaning": "difuzní koeficient (silně roste s teplotou T)",
+              "unit": "m²/s"
+            },
+            {
+              "sym": "∂C / ∂x",
+              "meaning": "koncentrační gradient (změna koncentrace C podél vzdálenosti x)",
+              "unit": "m⁻⁴"
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -4513,26 +4919,109 @@ window.UMV_TOPICS = [
         {
           "name": "Pákové pravidlo (podeutektoidní ocel při A₁)",
           "formula": "m_F / m_P = |c₀ − c_S| / |c_F − c₀|",
-          "units": "bezrozměrný poměr hmotností",
-          "note": "c_F = 0,018 % C, c_S = 0,765 % C; protilehlé rameno páky"
+          "units": "bezrozměrný poměr",
+          "note": "Hmotnostní podíl složky je úměrný délce PROTILEHLÉHO ramene konody (při A₁: c_F = 0,018 % C, c_S = 0,765 % C).",
+          "symbols": [
+            {
+              "sym": "m_F, m_P",
+              "meaning": "hmotnostní podíly feritu (F) a perlitu (P)",
+              "unit": "[-] nebo %"
+            },
+            {
+              "sym": "c₀",
+              "meaning": "celkový obsah uhlíku ve zkoumané oceli",
+              "unit": "% hm. C"
+            },
+            {
+              "sym": "c_F",
+              "meaning": "max. rozpustnost uhlíku ve feritu v bodě P (0,018 % C)",
+              "unit": "% hm. C"
+            },
+            {
+              "sym": "c_S",
+              "meaning": "eutektoidní koncentrace perlitu v bodě S (0,765 % C)",
+              "unit": "% hm. C"
+            }
+          ]
         },
         {
           "name": "Pákové pravidlo (nadeutektoidní ocel při A₁)",
           "formula": "m_CemII / m_P = |c_S − c₀| / |c₀ − c_Fe3C|",
-          "units": "bezrozměrný poměr hmotností",
-          "note": "c_S = 0,765 % C, c_Fe3C = 6,68 % C"
+          "units": "bezrozměrný poměr",
+          "note": "Určuje poměr sekundárního cementitu a perlitu u ocelí s 0,765–2,11 % C.",
+          "symbols": [
+            {
+              "sym": "m_CemII, m_P",
+              "meaning": "hmotnostní podíly sekundárního cementitu a perlitu",
+              "unit": "[-] nebo %"
+            },
+            {
+              "sym": "c₀",
+              "meaning": "celkový obsah uhlíku ve zkoumané oceli",
+              "unit": "% hm. C"
+            },
+            {
+              "sym": "c_S",
+              "meaning": "eutektoidní koncentrace perlitu (0,765 % C)",
+              "unit": "% hm. C"
+            },
+            {
+              "sym": "c_Fe3C",
+              "meaning": "obsah uhlíku v cementitu Fe₃C (6,68 % C)",
+              "unit": "% hm. C"
+            }
+          ]
         },
         {
-          "name": "Eutektoidní reakce (A₁)",
+          "name": "Eutektoidní reakce (čára A₁ / PSK)",
           "formula": "A (0,765 % C) ⇄ P [F (0,018 % C) + Fe₃C (6,68 % C)]",
           "units": "727 / 723 °C",
-          "note": "Izotermní rozpad v tuhém stavu"
+          "note": "Izotermní rozpad jedné tuhé fáze (austenitu) na lamelární dvoufázovou směs (perlit).",
+          "symbols": [
+            {
+              "sym": "A",
+              "meaning": "austenit – tuhý roztok uhlíku v Feγ (FCC)",
+              "unit": "—"
+            },
+            {
+              "sym": "P",
+              "meaning": "perlit – eutektoidní směs feritu a cementitu",
+              "unit": "—"
+            },
+            {
+              "sym": "F",
+              "meaning": "ferit – tuhý roztok uhlíku v Feα (BCC)",
+              "unit": "—"
+            },
+            {
+              "sym": "Fe₃C",
+              "meaning": "cementit – tvrdý a křehký karbid železa",
+              "unit": "—"
+            }
+          ]
         },
         {
-          "name": "Eutektická reakce",
+          "name": "Eutektická reakce (čára ECF)",
           "formula": "L (4,3 % C) ⇄ Ledeburit [A (2,14 % C) + Fe₃C (6,68 % C)]",
           "units": "1148 / 1147 °C",
-          "note": "Izotermní tuhnutí taveniny litin"
+          "note": "Izotermní tuhnutí taveniny bílých litin na eutektickou směs ledeburit.",
+          "symbols": [
+            {
+              "sym": "L",
+              "meaning": "kapalná tavenina slitiny Fe–C (Liquidus)",
+              "unit": "—"
+            },
+            {
+              "sym": "A",
+              "meaning": "austenit s maximální rozpustností C (bod E = 2,11–2,14 % C)",
+              "unit": "—"
+            },
+            {
+              "sym": "Fe₃C",
+              "meaning": "cementit (6,68 % C)",
+              "unit": "—"
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -5640,21 +6129,77 @@ window.UMV_TOPICS = [
       "formulas": [
         {
           "name": "Dekódování oceli tř. 10–11 (mimo 11 1xx)",
-          "formula": "Rm_min = (3. a 4. číslice) × 10 MPa",
+          "formula": "R_m,min = (3. a 4. číslice) × 10 MPa",
           "units": "MPa",
-          "note": "Příklad: 11 523 → 52 × 10 = 520 MPa"
+          "note": "Příklad: ČSN 11 523 → 52 × 10 = 520 MPa minimální pevnost v tahu.",
+          "symbols": [
+            {
+              "sym": "R_m,min",
+              "meaning": "zaručená minimální mez pevnosti oceli v tahu",
+              "unit": "MPa"
+            },
+            {
+              "sym": "10, 11",
+              "meaning": "první dvojčíslí = třída nelegované konstrukční oceli obvyklé jakosti",
+              "unit": "—"
+            },
+            {
+              "sym": "3.–4. číslice",
+              "meaning": "desítky MPa minimální meze pevnosti (výjimka 11 1xx = automatové)",
+              "unit": "—"
+            }
+          ]
         },
         {
-          "name": "Dekódování oceli tř. 12–16",
-          "formula": "1T L C P  (L = % legur, C = 1/10 % C)",
+          "name": "Dekódování ušlechtilé oceli tř. 12–16",
+          "formula": "1T L C P",
           "units": "% hm.",
-          "note": "Příklad: 16 322 → 3 % legur, 0,2 % C; C = 0 znamená > 0,9 % C"
+          "note": "Příklad: ČSN 16 322 → třída 16, cca 3 % legur, 0,2 % C (C = 0 znamená > 0,9 % C).",
+          "symbols": [
+            {
+              "sym": "1T",
+              "meaning": "třída oceli (12 uhlíková; 13–16 legované konstrukční)",
+              "unit": "—"
+            },
+            {
+              "sym": "L",
+              "meaning": "orientační součet legujících prvků (3. číslice)",
+              "unit": "% hm."
+            },
+            {
+              "sym": "C",
+              "meaning": "obsah uhlíku v desetinách procenta (4. číslice: 2 → 0,2 % C)",
+              "unit": "0,1 % hm."
+            },
+            {
+              "sym": "P",
+              "meaning": "pořadové číslo oceli (5. číslice)",
+              "unit": "—"
+            }
+          ]
         },
         {
-          "name": "Dekódování šedé a temperované litiny ČSN",
-          "formula": "42 24xx / 42 25xx → Rm_min = xx × 10 MPa",
+          "name": "Dekódování litin dle ČSN 42 006",
+          "formula": "42 2X YY  →  R_m,min = YY × 10 MPa",
           "units": "MPa",
-          "note": "U tvárné litiny 42 23xx platí násobek 100 MPa"
+          "note": "Pro šedou (24) a temperovanou (25) litinu platí × 10 MPa; pro tvárnou (23) platí × 100 MPa.",
+          "symbols": [
+            {
+              "sym": "42",
+              "meaning": "oborová třída ČSN pro hutnictví",
+              "unit": "—"
+            },
+            {
+              "sym": "2X",
+              "meaning": "druh litiny: 23 tvárná, 24 šedá, 25 bílá/temperovaná, 26–29 oceli na odlitky",
+              "unit": "—"
+            },
+            {
+              "sym": "YY",
+              "meaning": "kód minimální meze pevnosti R_m (pokud YY > 49 → žárupevná/žáruvzdorná)",
+              "unit": "MPa"
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -6715,22 +7260,63 @@ window.UMV_TOPICS = [
       ],
       "formulas": [
         {
-          "name": "Zušlechťování",
+          "name": "Zušlechťování oceli",
           "formula": "Zušlechťování = Kalení + Vysokoteplotní popouštění (400–650 °C)",
           "units": "°C",
-          "note": "Optimální kombinace pevnosti, houževnatosti a plasticity"
+          "note": "Poskytuje optimální kombinaci vysoké pevnosti, houževnatosti a plasticity (sorbitická struktura).",
+          "symbols": [
+            {
+              "sym": "Kalení",
+              "meaning": "ohřev do austenitu + rychlé ochlazení → vznik tvrdého martenzitu",
+              "unit": "—"
+            },
+            {
+              "sym": "Popouštění",
+              "meaning": "následný ohřev pod teplotu A₁ (727 °C) ke snížení křehkosti a pnutí",
+              "unit": "°C"
+            }
+          ]
         },
         {
-          "name": "Modifikace železa dle teploty",
+          "name": "Modifikace čistého železa dle teploty",
           "formula": "Fe_α (BCC, <912 °C) ↔ Fe_γ (FCC, 912–1392 °C) ↔ Fe_δ (BCC, >1392 °C)",
           "units": "°C",
-          "note": "Základ překrystalizace při normalizaci a kalení"
+          "note": "Změna mřížky BCC ↔ FCC umožňuje překrystalizaci při normalizaci a kalení ocelí.",
+          "symbols": [
+            {
+              "sym": "Fe_α",
+              "meaning": "nízkoteplotní modifikace železa (BCC, feromagnetické do 769 °C)",
+              "unit": "—"
+            },
+            {
+              "sym": "Fe_γ",
+              "meaning": "středněoteplotní modifikace (FCC, rozpouští až 2,11 % C → austenit)",
+              "unit": "—"
+            },
+            {
+              "sym": "Fe_δ",
+              "meaning": "vysokoteplotní modifikace (BCC s větším mřížkovým parametrem)",
+              "unit": "—"
+            }
+          ]
         },
         {
-          "name": "Podmínka vzniku martenzitu",
-          "formula": "v_ochlazování >= v_kritická",
+          "name": "Podmínka vzniku martenzitu (kalení)",
+          "formula": "v_ochlazování ≥ v_kritická",
           "units": "°C/s",
-          "note": "Nadkritická rychlost potlačí difuzní přeměnu na ferit a perlit"
+          "note": "Při nadkritické rychlosti ochlazení z austenitu nestihne proběhnout difuzní rozpad na ferit a perlit (křivka v ARA diagramu mine „nos“).",
+          "symbols": [
+            {
+              "sym": "v_ochlazování",
+              "meaning": "skutečná rychlost ochlazování (voda > olej > vzduch)",
+              "unit": "°C/s"
+            },
+            {
+              "sym": "v_kritická",
+              "meaning": "minimální (kritická) rychlost potřebná ke vzniku 100 % martenzitu",
+              "unit": "°C/s"
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -7774,16 +8360,50 @@ window.UMV_TOPICS = [
       ],
       "formulas": [
         {
-          "name": "Stupeň redukce při tažení (zpevnění Al)",
-          "formula": "redukce = ((S0 - S1) / S0) × 100",
+          "name": "Stupeň redukce při tažení (zpevnění za studena)",
+          "formula": "r = ((S₀ − S₁) / S₀) × 100 %",
           "units": "%",
-          "note": "Se zvětšující se redukcí roste mez pevnosti Rm a klesá tažnost A"
+          "note": "Se zvětšující se redukcí průřezu roste deformační zpevnění (stoupá R_m a klesá tažnost A).",
+          "symbols": [
+            {
+              "sym": "r",
+              "meaning": "stupeň redukce (relativní zmenšení průřezu)",
+              "unit": "%"
+            },
+            {
+              "sym": "S₀",
+              "meaning": "počáteční průřez drátu / tyče před tažením",
+              "unit": "mm²"
+            },
+            {
+              "sym": "S₁",
+              "meaning": "výsledný průřez po protažení průvlakem",
+              "unit": "mm²"
+            }
+          ]
         },
         {
           "name": "Číselná značka neželezných kovů ČSN 42 0055",
-          "formula": "42 [3=těžký / 4=lehký][sudá=tvář. / lichá=slév.]XX.XX",
+          "formula": "42 [3/4][sudá/lichá] XX . XX",
           "units": "—",
-          "note": "Např. 42 4337 = lehký slévárenský; 42 3016 = těžký tvářený"
+          "note": "Např. 42 4337 = lehký slévárenský (Al slitina); 42 3016 = těžký tvářený (Cu slitina).",
+          "symbols": [
+            {
+              "sym": "42",
+              "meaning": "oborová třída hutnictví",
+              "unit": "—"
+            },
+            {
+              "sym": "3 / 4",
+              "meaning": "3. číslice: 3 = těžký neželezný kov (Cu, Ni, Zn…), 4 = lehký (Al, Mg, Ti)",
+              "unit": "—"
+            },
+            {
+              "sym": "sudá / lichá",
+              "meaning": "4. číslice: sudá = tvářená slitina, lichá = slévárenská slitina",
+              "unit": "—"
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -8797,16 +9417,35 @@ window.UMV_TOPICS = [
       ],
       "formulas": [
         {
-          "name": "Oxid křemičitý (čistý křemen)",
-          "formula": "SiO₂",
-          "units": "Tt = 1610 °C",
-          "note": "Základ křemičitých skel s vysokou propustností pro UV záření"
+          "name": "Oxid křemičitý (základ křemičitých skel)",
+          "formula": "SiO₂  (T_t = 1610 °C)",
+          "units": "°C",
+          "note": "Čistý křemen tvoří křemičitá skla s výbornou propustností pro UV záření.",
+          "symbols": [
+            {
+              "sym": "SiO₂",
+              "meaning": "oxid křemičitý (křemen – sklotvorný oxid)",
+              "unit": "—"
+            },
+            {
+              "sym": "T_t",
+              "meaning": "teplota tání čistého SiO₂ (1610 °C)",
+              "unit": "°C"
+            }
+          ]
         },
         {
-          "name": "Oxid olovnatý (složka křišťálu)",
-          "formula": "PbO (18–35 %)",
+          "name": "Oxid olovnatý v křišťálovém skle",
+          "formula": "PbO = 18–35 % hm.",
           "units": "hm. %",
-          "note": "Zvyšuje index lomu světla a zajišťuje absorpci RTG záření"
+          "note": "Nahrazuje vápenaté složky běžného skla; zvyšuje index lomu (lesk) a pohlcuje RTG záření.",
+          "symbols": [
+            {
+              "sym": "PbO",
+              "meaning": "oxid olovnatý přidávaný do olovnatokřemičitého (křišťálového) skla",
+              "unit": "% hm."
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -9878,21 +10517,72 @@ window.UMV_TOPICS = [
       "formulas": [
         {
           "name": "Polymerace etylenu na polyetylen",
-          "formula": "n C₂H₄ → [C₂H₄]ₙ",
+          "formula": "n C₂H₄ → [−CH₂−CH₂−]ₙ",
           "units": "—",
-          "note": "Monomer (etylen) → makromolekula tvořená opakujícími se mery"
+          "note": "Základní schéma vzniku makromolekuly spojováním monomerů do opakujících se merů.",
+          "symbols": [
+            {
+              "sym": "n",
+              "meaning": "polymerační stupeň (počet opakujících se stavebních jednotek v řetězci)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "C₂H₄",
+              "meaning": "monomer (výchozí nízkomolekulární látka – etylen)",
+              "unit": "—"
+            },
+            {
+              "sym": "[−CH₂−CH₂−]",
+              "meaning": "mer (opakující se stavební jednotka řetězce polyetylenu)",
+              "unit": "—"
+            }
+          ]
         },
         {
-          "name": "Pořadí charakteristických teplot semikrystalického polymeru",
-          "formula": "Tg < Tc < Tm",
+          "name": "Charakteristické teploty semikrystalického polymeru",
+          "formula": "T_g < T_c < T_m",
           "units": "°C",
-          "note": "Skelný přechod < teplota krystalizace < teplota tání"
+          "note": "Měří se pomocí DSC (diferenční skenovací kalorimetrie); čistě amorfní polymery (PS) mají jen T_g.",
+          "symbols": [
+            {
+              "sym": "T_g",
+              "meaning": "teplota skelného přechodu (přechod sklovitý ↔ kaučukovitý stav)",
+              "unit": "°C"
+            },
+            {
+              "sym": "T_c",
+              "meaning": "teplota krystalizace (exotermický pík při tvorbě krystalitů)",
+              "unit": "°C"
+            },
+            {
+              "sym": "T_m",
+              "meaning": "teplota tání krystalitů (endotermický pík při tavení)",
+              "unit": "°C"
+            }
+          ]
         },
         {
           "name": "Značení architektury kopolymerů",
-          "formula": "-co- (náhodný), -b- (blokový), -g- (roubovaný)",
+          "formula": "-co- (náhodný) | -b- (blokový) | -g- (roubovaný)",
           "units": "—",
-          "note": "Př. poly(styren-b-butadien), poly(styren-g-butadien)"
+          "note": "Např. poly(styren-b-butadien) = blokový kopolymer, poly(styren-g-butadien) = roubovaný.",
+          "symbols": [
+            {
+              "sym": "-co-",
+              "meaning": "statistický / náhodný kopolymer (střídání merů náhodně)",
+              "unit": "—"
+            },
+            {
+              "sym": "-b-",
+              "meaning": "blokový kopolymer (delší bloky jednoho meru za bloky druhého)",
+              "unit": "—"
+            },
+            {
+              "sym": "-g-",
+              "meaning": "roubovaný (graft) kopolymer (postranní větve z druhého monomeru)",
+              "unit": "—"
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -10923,25 +11613,108 @@ window.UMV_TOPICS = [
           "name": "Značení ocelí podle ČSN",
           "formula": "1. XX XXX . X₁ X₂",
           "units": "—",
-          "note": "1 = ocel; XX = třída (10–19); X₁ = tepelné zpracování; X₂ = stupeň přetváření"
+          "note": "Základní pětimístné číslo + dvě doplňkové číslice stavu dodávky za tečkou.",
+          "symbols": [
+            {
+              "sym": "1",
+              "meaning": "třída materiálu = ocel",
+              "unit": "—"
+            },
+            {
+              "sym": "XX",
+              "meaning": "třída oceli (10–17 konstrukční/korozivzdorné, 19 nástrojové)",
+              "unit": "—"
+            },
+            {
+              "sym": "X₁",
+              "meaning": "1. doplňková číslice = stav tepelného zpracování (0 nezprac., 1 normal., 4 kalený, 6–8 zušl.)",
+              "unit": "—"
+            },
+            {
+              "sym": "X₂",
+              "meaning": "2. doplňková číslice = stupeň přetváření za studena (0 až 7)",
+              "unit": "—"
+            }
+          ]
         },
         {
           "name": "Značení plastů podle ČSN",
           "formula": "64 D P XX . T B V",
           "units": "—",
-          "note": "64 = plasty; D = druh (2 reakto, 3 termo, 4 laminát); P = pryskyřice; T = tekutost; B/V = barva/vzhled"
+          "note": "Kompletní systém kódování reaktoplastů, termoplastů a laminátů v ČSN.",
+          "symbols": [
+            {
+              "sym": "64",
+              "meaning": "oborová třída ČSN = plasty",
+              "unit": "—"
+            },
+            {
+              "sym": "D",
+              "meaning": "druh plastu: 2 reaktoplasty, 3 termoplasty, 4 vrstvené hmoty (lamináty)",
+              "unit": "—"
+            },
+            {
+              "sym": "P",
+              "meaning": "druh pryskyřice (1 fenoplasty, 3 aminoplasty, 6 polyestery, 7 epoxidy, 8 silikony)",
+              "unit": "—"
+            },
+            {
+              "sym": "T",
+              "meaning": "tekutost (1 velmi dobrá až 5 velmi malá)",
+              "unit": "—"
+            },
+            {
+              "sym": "B, V",
+              "meaning": "barva (0 černá až 9 bílá) a vzhled (1 transparentní, 2 průsvitný, 3 krycí)",
+              "unit": "—"
+            }
+          ]
         },
         {
           "name": "Značení pryží podle ČSN",
           "formula": "62 2XXX . XXX",
           "units": "—",
-          "note": "62 = gumárenský průmysl; 2 = pryž; doplňkové číslice = přídavné vlastnosti"
+          "note": "Základní kódování gumárenských směsí a pryží v ČSN.",
+          "symbols": [
+            {
+              "sym": "62",
+              "meaning": "oborová třída ČSN = gumárenský průmysl",
+              "unit": "—"
+            },
+            {
+              "sym": "2",
+              "meaning": "označení pryže (elastomeru)",
+              "unit": "—"
+            },
+            {
+              "sym": "XXX",
+              "meaning": "pevnostní, typové a doplňkové provozní vlastnosti",
+              "unit": "—"
+            }
+          ]
         },
         {
-          "name": "Relativní specifická pevnost",
-          "formula": "Rms = (Rm / ρ) / (Rm / ρ)_Al",
+          "name": "Relativní specifická pevnost (vůči Al)",
+          "formula": "R_ms,rel = (R_m / ρ) / (R_m / ρ)_Al",
           "units": "bezrozměrná [-]",
-          "note": "Normalizováno k hliníku (Al = 1) na grafech snímků 204–206"
+          "note": "Normalizováno k hliníku (Al = 1) pro přímé srovnání kompozitů GF30/GF50 a kovů v ÚMV 11.",
+          "symbols": [
+            {
+              "sym": "R_m",
+              "meaning": "mez pevnosti daného materiálu v tahu",
+              "unit": "MPa"
+            },
+            {
+              "sym": "ρ",
+              "meaning": "hustota daného materiálu",
+              "unit": "g/cm³"
+            },
+            {
+              "sym": "(R_m / ρ)_Al",
+              "meaning": "referenční specifická pevnost hliníku (= 1)",
+              "unit": "kN·m/kg"
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -12042,37 +12815,192 @@ window.UMV_TOPICS = [
           "name": "Normálové smluvní napětí",
           "formula": "σ = F / S₀",
           "units": "Pa, MPa (N/mm²)",
-          "note": "F – osová síla [N], S₀ – původní průřez [m² nebo mm²]"
+          "note": "Základní definice napětí při jednoosém tahu nebo tlaku (1 MPa = 1 N/mm²).",
+          "symbols": [
+            {
+              "sym": "σ",
+              "meaning": "normálové smluvní napětí (vztažené k počátečnímu průřezu)",
+              "unit": "MPa"
+            },
+            {
+              "sym": "F",
+              "meaning": "působící osová zatěžovací síla",
+              "unit": "N"
+            },
+            {
+              "sym": "S₀",
+              "meaning": "počáteční průřez zkušební tyče před zatížením",
+              "unit": "mm²"
+            }
+          ]
         },
         {
-          "name": "Poměrné prodloužení",
+          "name": "Poměrné prodloužení (deformace)",
           "formula": "ε = ΔL / L₀ = (L − L₀) / L₀",
           "units": "bezrozměrné [-], [%]",
-          "note": "Nezávislé na absolutní délce součásti"
+          "note": "Umožňuje srovnávat deformaci těles různých délek.",
+          "symbols": [
+            {
+              "sym": "ε",
+              "meaning": "poměrné podélné prodloužení",
+              "unit": "[-] nebo %"
+            },
+            {
+              "sym": "ΔL",
+              "meaning": "absolutní změna délky (L − L₀)",
+              "unit": "mm"
+            },
+            {
+              "sym": "L₀",
+              "meaning": "počáteční měřená délka vzorku",
+              "unit": "mm"
+            },
+            {
+              "sym": "L",
+              "meaning": "okamžitá délka vzorku při zatížení",
+              "unit": "mm"
+            }
+          ]
         },
         {
-          "name": "Hookův zákon",
-          "formula": "σ = E · ε",
-          "units": "E [MPa, GPa]",
-          "note": "Platí jen v lineárně pružné oblasti (do σ_U)"
+          "name": "Hookeův zákon (lineární pružnost)",
+          "formula": "σ = E · ε  ⇒  E = σ / ε",
+          "units": "MPa, GPa",
+          "note": "Platí jen v lineárně pružné oblasti (do meze úměrnosti σ_U); směrnice přímky = tuhost E.",
+          "symbols": [
+            {
+              "sym": "σ",
+              "meaning": "normálové napětí v pružné oblasti",
+              "unit": "MPa"
+            },
+            {
+              "sym": "E",
+              "meaning": "modul pružnosti v tahu (Youngův modul; ocel ~210 GPa, Al ~70 GPa)",
+              "unit": "GPa"
+            },
+            {
+              "sym": "ε",
+              "meaning": "poměrné pružné prodloužení",
+              "unit": "[-]"
+            }
+          ]
+        },
+        {
+          "name": "Mez pevnosti, tažnost a kontrakce",
+          "formula": "R_m = F_m / S₀;  A = ((L_u − L₀) / L₀) · 100 %;  Z = ((S₀ − S_u) / S₀) · 100 %",
+          "units": "MPa | %",
+          "note": "Hlavní výstupy tahové zkoušky: R_m udává pevnost, A a Z udávají plasticitu (tvárnost).",
+          "symbols": [
+            {
+              "sym": "R_m",
+              "meaning": "mez pevnosti v tahu",
+              "unit": "MPa"
+            },
+            {
+              "sym": "F_m",
+              "meaning": "maximální tahová síla dosažená během zkoušky",
+              "unit": "N"
+            },
+            {
+              "sym": "A",
+              "meaning": "tažnost – poměrné trvalé prodloužení po přetržení",
+              "unit": "%"
+            },
+            {
+              "sym": "Z",
+              "meaning": "kontrakce – poměrné zúžení průřezu v místě lomu",
+              "unit": "%"
+            },
+            {
+              "sym": "L_u, S_u",
+              "meaning": "délka a minimální průřez vzorku po přetržení",
+              "unit": "mm, mm²"
+            }
+          ]
         },
         {
           "name": "Poissonův poměr",
           "formula": "ν = −ε_q / ε",
           "units": "bezrozměrný [-]",
-          "note": "Poměr příčné a podélné poměrné deformace"
+          "note": "Vyjadřuje příčné zúžení při podélném natahování (ocel ≈ 0,3; kovy 0,25–0,35; max. teoreticky 0,5).",
+          "symbols": [
+            {
+              "sym": "ν",
+              "meaning": "Poissonovo číslo (poměr příčné a podélné deformace)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "ε_q",
+              "meaning": "příčné poměrné zkrácení (záporné při tahu → minus dává kladné ν)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "ε",
+              "meaning": "podélné poměrné prodloužení",
+              "unit": "[-]"
+            }
+          ]
         },
         {
           "name": "Dovolené napětí",
           "formula": "σ_D = R_e / k",
           "units": "MPa",
-          "note": "k – součinitel bezpečnosti (1,5 ÷ 5)"
+          "note": "Při výpočtu součásti musí skutečné napětí splnit σ ≤ σ_D.",
+          "symbols": [
+            {
+              "sym": "σ_D",
+              "meaning": "dovolené napětí v konstrukci",
+              "unit": "MPa"
+            },
+            {
+              "sym": "R_e",
+              "meaning": "mez kluzu materiálu (nebo smluvní R_p0,2)",
+              "unit": "MPa"
+            },
+            {
+              "sym": "k",
+              "meaning": "koeficient (součinitel) bezpečnosti (obvykle 1,5 ÷ 5)",
+              "unit": "[-]"
+            }
+          ]
         },
         {
-          "name": "Ohybové napětí a 3-bodový moment",
-          "formula": "σ = M_b / W = (M_b / I)·z;  M_b = F·L_s / 4",
-          "units": "I [m⁴], W [m³], σ [Pa]",
-          "note": "W = I / z je průřezový modul, L_s rozteč podpor"
+          "name": "Ohybové napětí a 3-bodový ohybový moment",
+          "formula": "σ = M_b / W = (M_b / I) · z;  M_b = F · L_s / 4",
+          "units": "MPa | N·m",
+          "note": "Maximální ohybové napětí vzniká v krajních vláknech (největší vzdálenost z od neutrální osy).",
+          "symbols": [
+            {
+              "sym": "σ",
+              "meaning": "normálové ohybové napětí",
+              "unit": "Pa / MPa"
+            },
+            {
+              "sym": "M_b",
+              "meaning": "ohybový moment (u 3-bodového ohybu uprostřed rozpětí F·L_s / 4)",
+              "unit": "N·m"
+            },
+            {
+              "sym": "W",
+              "meaning": "průřezový modul v ohybu (W = I / z_max)",
+              "unit": "m³"
+            },
+            {
+              "sym": "I",
+              "meaning": "kvadratický moment průřezu",
+              "unit": "m⁴"
+            },
+            {
+              "sym": "z",
+              "meaning": "vzdálenost sledovaného vlákna od neutrální osy",
+              "unit": "m"
+            },
+            {
+              "sym": "F, L_s",
+              "meaning": "zatěžovací síla uprostřed a rozteč podpor",
+              "unit": "N, m"
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -13134,28 +14062,116 @@ window.UMV_TOPICS = [
       ],
       "formulas": [
         {
-          "name": "Nárazová práce",
+          "name": "Nárazová práce (Charpyho kladivo)",
           "formula": "K = E_p1 − E_p2 = m · g · (h₁ − h₂)",
           "units": "J",
-          "note": "Značí se KV (V-vrub) nebo KU (U-vrub)"
+          "note": "Značí se KV (pro V-vrub) nebo KU (pro U-vrub).",
+          "symbols": [
+            {
+              "sym": "K",
+              "meaning": "spotřebovaná nárazová práce při přeražení vzorku (KV / KU)",
+              "unit": "J"
+            },
+            {
+              "sym": "E_p1, E_p2",
+              "meaning": "potenciální energie kladiva před spuštěním a v nejvyšším bodě po nárazu",
+              "unit": "J"
+            },
+            {
+              "sym": "m",
+              "meaning": "hmotnost kyvadla (beranu)",
+              "unit": "kg"
+            },
+            {
+              "sym": "g",
+              "meaning": "tíhové zrychlení (~9,81 m/s²)",
+              "unit": "m/s²"
+            },
+            {
+              "sym": "h₁, h₂",
+              "meaning": "počáteční výška a výška výkyvu kladiva po přeražení",
+              "unit": "m"
+            }
+          ]
         },
         {
-          "name": "Rázová houževnatost (bez vrubu)",
+          "name": "Rázová houževnatost (těleso bez vrubu)",
           "formula": "KC = K / (h · b)",
           "units": "J·cm⁻² (nebo J·m⁻²)",
-          "note": "h – tloušťka, b – šířka celého průřezu"
+          "note": "Vztaženo k celému počátečnímu průřezu tělesa bez vrubu.",
+          "symbols": [
+            {
+              "sym": "KC",
+              "meaning": "rázová houževnatost tělesa bez vrubu",
+              "unit": "J/cm²"
+            },
+            {
+              "sym": "K",
+              "meaning": "nárazová práce",
+              "unit": "J"
+            },
+            {
+              "sym": "h",
+              "meaning": "tloušťka (výška) zkušebního tělesa",
+              "unit": "cm"
+            },
+            {
+              "sym": "b",
+              "meaning": "šířka zkušebního tělesa",
+              "unit": "cm"
+            }
+          ]
         },
         {
-          "name": "Vrubová houževnatost (s vrubem)",
+          "name": "Vrubová houževnatost (těleso s vrubem)",
           "formula": "KCV = KV / (h · b_H)",
           "units": "J·cm⁻² (nebo kJ·m⁻²)",
-          "note": "b_H – šířka průřezu pod vrubem (analogicky KCU)"
+          "note": "Standardní Charpyho těleso 10×10×55 mm s 2 mm V-vrubem má průřez pod vrubem 10×8 = 80 mm² = 0,8 cm².",
+          "symbols": [
+            {
+              "sym": "KCV",
+              "meaning": "vrubová houževnatost pro V-vrub (analogicky KCU pro U-vrub)",
+              "unit": "J/cm²"
+            },
+            {
+              "sym": "KV",
+              "meaning": "nárazová práce spotřebovaná na tělese s V-vrubem",
+              "unit": "J"
+            },
+            {
+              "sym": "h",
+              "meaning": "tloušťka tělesa (standardně 10 mm)",
+              "unit": "cm"
+            },
+            {
+              "sym": "b_H",
+              "meaning": "zbytková šířka průřezu pod dnem vrubu (8 mm u V-vrubu)",
+              "unit": "cm"
+            }
+          ]
         },
         {
           "name": "Energie průrazu (padající tluk)",
           "formula": "W = ∫ F(x) dx",
           "units": "J",
-          "note": "Plocha pod instrumentovanou křivkou síla–dráha"
+          "note": "Odpovídá ploše pod instrumentovanou křivkou závislosti síly na dráze průrazu.",
+          "symbols": [
+            {
+              "sym": "W",
+              "meaning": "celková energie spotřebovaná k proražení desky/tělesa",
+              "unit": "J"
+            },
+            {
+              "sym": "F(x)",
+              "meaning": "okamžitá síla působící na průrazník v závislosti na dráze",
+              "unit": "N"
+            },
+            {
+              "sym": "x",
+              "meaning": "dráha (hloubka průniku) průrazníku",
+              "unit": "m"
+            }
+          ]
         }
       ],
       "mnemonics": [
@@ -14236,34 +15252,165 @@ window.UMV_TOPICS = [
       ],
       "formulas": [
         {
-          "name": "Rockwellova tvrdost",
+          "name": "Brinellova tvrdost (HBW)",
+          "formula": "HBW = 0,102 · (2F) / (π · D · (D − √(D² − d²)))",
+          "units": "HBW",
+          "note": "Kulička ze slinutého karbidu (1–10 mm) pro měkké oceli, litiny a neželezné kovy; faktor 0,102 převádí N na kp.",
+          "symbols": [
+            {
+              "sym": "HBW",
+              "meaning": "Brinellova tvrdost měřená tvrdokovovou (W) kuličkou",
+              "unit": "HBW"
+            },
+            {
+              "sym": "F",
+              "meaning": "zkušební zatížení",
+              "unit": "N"
+            },
+            {
+              "sym": "D",
+              "meaning": "průměr vtlačované kuličky (např. 10 mm, 5 mm, 2,5 mm)",
+              "unit": "mm"
+            },
+            {
+              "sym": "d",
+              "meaning": "naměřený průměr kruhového vtisku v povrchu vzorku",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "name": "Vickersova tvrdost (HV)",
+          "formula": "HV = 0,102 · (2F · sin(68°)) / d² ≈ 0,1891 · F / d²",
+          "units": "HV",
+          "note": "Čtyřboký diamantový jehlan s vrcholovým úhlem 136° (polovina = 68°); univerzální a nezávislá na zatížení.",
+          "symbols": [
+            {
+              "sym": "HV",
+              "meaning": "Vickersova tvrdost",
+              "unit": "HV"
+            },
+            {
+              "sym": "F",
+              "meaning": "zkušební zatížení",
+              "unit": "N"
+            },
+            {
+              "sym": "d",
+              "meaning": "průměrná délka úhlopříčky čtvercového vtisku d = (d₁ + d₂)/2",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "name": "Rockwellova tvrdost (HRA, HRB, HRC)",
           "formula": "HR = N − (d / s)",
           "units": "bezrozměrné [-]",
-          "note": "s = 0,002 mm; N = 100 (HRA, HRC), N = 130 (HRB); d = trvalá hloubka vtisku"
+          "note": "Měří přímo trvalý přírůstek hloubky vtisku po předběžném zatížení F₀ (bez optického odečtu).",
+          "symbols": [
+            {
+              "sym": "HR",
+              "meaning": "výsledná tvrdost podle Rockwella (HRC kužel, HRB kulička)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "N",
+              "meaning": "konstanta stupnice: N = 100 (HRA, HRC), N = 130 (HRB)",
+              "unit": "[-]"
+            },
+            {
+              "sym": "d",
+              "meaning": "trvalý přírůstek hloubky vtisku po odlehčení hlavního zatížení",
+              "unit": "mm"
+            },
+            {
+              "sym": "s",
+              "meaning": "hodnota jednoho dílku stupnice (s = 0,002 mm)",
+              "unit": "mm"
+            }
+          ]
         },
         {
           "name": "Přepočet kilopondu na newton",
           "formula": "1 kp = 9,80665 N",
           "units": "N",
-          "note": "60 kp ≈ 588 N, 100 kp ≈ 980 N, 150 kp ≈ 1471 N"
+          "note": "HRA = 60 kp (≈588 N), HRB = 100 kp (≈980 N), HRC = 150 kp (≈1471 N).",
+          "symbols": [
+            {
+              "sym": "kp",
+              "meaning": "kilopond – starší technická jednotka síly (tíha 1 kg)",
+              "unit": "kp"
+            },
+            {
+              "sym": "N",
+              "meaning": "newton – základní jednotka síly v soustavě SI",
+              "unit": "N"
+            }
+          ]
         },
         {
-          "name": "Vtisková tvrdost (nanoindentace)",
+          "name": "Vtisková tvrdost (instrumentovaná nanoindentace)",
           "formula": "H_IT = F_max / A_p(h_c)",
           "units": "MPa, GPa",
-          "note": "A_p(h_c) – průmět kontaktní plochy při kontaktní hloubce h_c (Oliver–Pharr)"
+          "note": "Metoda Olivera–Pharra s trojbokým Berkovichovým diamantovým indentorem (ISO 14577).",
+          "symbols": [
+            {
+              "sym": "H_IT",
+              "meaning": "vtisková (indentační) tvrdost",
+              "unit": "MPa, GPa"
+            },
+            {
+              "sym": "F_max",
+              "meaning": "maximální dosažená vtisková síla",
+              "unit": "N / mN"
+            },
+            {
+              "sym": "A_p(h_c)",
+              "meaning": "průmět kontaktní plochy indentoru při kontaktní hloubce h_c",
+              "unit": "m² / nm²"
+            }
+          ]
         },
         {
           "name": "Kontaktní tuhost (odlehčovací křivka)",
           "formula": "S = (dF / dh)|_h_max",
           "units": "N·m⁻¹",
-          "note": "Vstup pro výpočet vtiskového modulu pružnosti E_IT"
+          "note": "Směrnice počátku odlehčovací části křivky F–h; vstup pro výpočet vtiskového modulu E_IT.",
+          "symbols": [
+            {
+              "sym": "S",
+              "meaning": "kontaktní tuhost v horní části odlehčovací křivky",
+              "unit": "N/m"
+            },
+            {
+              "sym": "dF / dh",
+              "meaning": "derivace síly F podle hloubky vniku h v bodě maxima h_max",
+              "unit": "N/m"
+            }
+          ]
         },
         {
-          "name": "Podíl elastické práce",
+          "name": "Podíl elastické indentační práce",
           "formula": "η_IT = (W_el / W_tot) · 100 %",
           "units": "%",
-          "note": "W_tot = W_el + W_pl z ploch pod křivkou F–h"
+          "note": "Vyhodnocuje poměr vratné (pružné) a celkové práce z ploch pod křivkou F–h.",
+          "symbols": [
+            {
+              "sym": "η_IT",
+              "meaning": "procentuální podíl elastické práce při vtisku",
+              "unit": "%"
+            },
+            {
+              "sym": "W_el",
+              "meaning": "elastická (vratná) práce při odlehčení",
+              "unit": "J / nJ"
+            },
+            {
+              "sym": "W_tot",
+              "meaning": "celková mechanická práce vtisku (W_tot = W_el + W_pl)",
+              "unit": "J / nJ"
+            }
+          ]
         }
       ],
       "mnemonics": [
